@@ -1,112 +1,112 @@
 {
-  "date": "2026-11-27",
-  "fetched_at": "2026-11-27T04:46:10+08:00",
+  "date": "2026-11-29",
+  "fetched_at": "2026-11-29T04:46:12+08:00",
   "limit_per_site": 6,
   "sources": {
     "producthunt": [
       {
         "source": "producthunt",
-        "title": "Mime",
-        "url": "https://www.producthunt.com/products/mime",
-        "desc": "Silent dictation: mouth the words and it types them",
+        "title": "Tano",
+        "url": "https://www.producthunt.com/products/tano",
+        "desc": "Korean vocabulary app that skips the words you know",
+        "published": "2026-11-22"
+      },
+      {
+        "source": "producthunt",
+        "title": "Microsoft-Decision-1.1",
+        "url": "https://www.producthunt.com/products/microsoft-decision-1-1",
+        "desc": "Microsoft's decision model: calibrated, 2x faster, now GA",
+        "published": "2026-11-17"
+      },
+      {
+        "source": "producthunt",
+        "title": "RetainIQ",
+        "url": "https://www.producthunt.com/products/retainiq-2",
+        "desc": "Know which customers need attention, why & what to do next",
+        "published": "2026-11-14"
+      },
+      {
+        "source": "producthunt",
+        "title": "DearDarling",
+        "url": "https://www.producthunt.com/products/deardarling",
+        "desc": "A couples messenger with a mutual friend, Pip",
+        "published": "2026-11-07"
+      },
+      {
+        "source": "producthunt",
+        "title": "Cognition SWE-2.1",
+        "url": "https://www.producthunt.com/products/cognition-swe-2-1",
+        "desc": "A long-horizon coding model with a 10x faster Ultrafast mode",
         "published": "2026-11-24"
       },
       {
         "source": "producthunt",
-        "title": "Upsolve Harness 2.0",
-        "url": "https://www.producthunt.com/products/upsolve-ai",
-        "desc": "A data agent that's 2x faster and learns every user",
-        "published": "2026-11-25"
-      },
-      {
-        "source": "producthunt",
-        "title": "NEXUS",
-        "url": "https://www.producthunt.com/products/nexus-42",
-        "desc": "Map codebase locally and AI changes only what you approved",
-        "published": "2026-11-25"
-      },
-      {
-        "source": "producthunt",
-        "title": "Chunkify",
-        "url": "https://www.producthunt.com/products/chunkify",
-        "desc": "Video Streaming API for Developers & AI Agents",
-        "published": "2026-11-23"
-      },
-      {
-        "source": "producthunt",
-        "title": "OpenChat",
-        "url": "https://www.producthunt.com/products/openchat-5",
-        "desc": "Open-source live chat in your own Cloudflare account",
-        "published": "2026-11-25"
-      },
-      {
-        "source": "producthunt",
-        "title": "Hello Transcribe 5",
-        "url": "https://www.producthunt.com/products/hello-transcribe",
-        "desc": "Private transcription with speaker labels, all on device",
-        "published": "2026-11-25"
+        "title": "ro",
+        "url": "https://www.producthunt.com/products/ro",
+        "desc": "I won't bother you",
+        "published": "2026-11-22"
       }
     ],
     "hn_show": [
       {
         "source": "hn_show",
-        "title": "Show HN: Three Linux VMs in a browser tab, each running a different browser",
-        "url": "https://news.ycombinator.com/item?id=50656036",
-        "score": 82,
-        "comments": 22,
-        "published": "2026-11-26",
-        "by": "michidk",
-        "desc": ""
+        "title": "Show HN: I made a tiny live replica of SFO",
+        "url": "https://news.ycombinator.com/item?id=50681616",
+        "score": 8,
+        "comments": 1,
+        "published": "2026-11-28",
+        "by": "eiiot",
+        "desc": "Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up"
       },
       {
         "source": "hn_show",
-        "title": "Show HN: Fuck_data_brokers.py",
-        "url": "https://news.ycombinator.com/item?id=50658191",
-        "score": 20,
-        "comments": 3,
-        "published": "2026-11-26",
-        "by": "gary23w",
-        "desc": ""
+        "title": "Show HN: Luciole Mono – terminal font designed for legibility",
+        "url": "https://news.ycombinator.com/item?id=50677091",
+        "score": 131,
+        "comments": 49,
+        "published": "2026-11-28",
+        "by": "BaudouinVH",
+        "desc": "TLDR : Atkinson Hyperlegible Mono alternative Luciole Mono is a vibe-clauded derivative of Luciole.Luciole was designed for visually impaired readers by Laurent Bourcellier and Jonathan Perez, at the "
       },
       {
         "source": "hn_show",
-        "title": "Show HN: SimDrop – Running iOS simulators in the macOS Finder sidebar",
-        "url": "https://news.ycombinator.com/item?id=50657070",
-        "score": 22,
-        "comments": 5,
-        "published": "2026-11-26",
-        "by": "rxliuli",
-        "desc": "Hi HN, I made a small macOS utility for my own iOS simulator workflow. I kept running into two annoyances: getting config files in and out of a simulator is clunky (digging into CoreSimulator UUID fol"
+        "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
+        "url": "https://news.ycombinator.com/item?id=50667726",
+        "score": 413,
+        "comments": 143,
+        "published": "2026-11-27",
+        "by": "mday404",
+        "desc": "a ball will fall. trade on where it lands. I made this game! Some technical details: The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a sma"
       },
       {
         "source": "hn_show",
-        "title": "Show HN: Olumino, a Markdown notes and spaced repetition app",
-        "url": "https://news.ycombinator.com/item?id=50651099",
-        "score": 19,
-        "comments": 9,
-        "published": "2026-11-26",
-        "by": "Wiyseful",
-        "desc": "I was inspired by Mochi and Anki, but wanted to make something that’s a mix of the two. Anki is very confusing and has an outdated interface while Mochi is very simple and has a more minimalist interf"
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: Décor does HTML widgets for the Mac (you know, like in the old days)",
-        "url": "https://news.ycombinator.com/item?id=50659437",
-        "score": 2,
+        "title": "Show HN: Cowl – Hide unwanted monitor audio outputs on macOS",
+        "url": "https://news.ycombinator.com/item?id=50680220",
+        "score": 4,
         "comments": 0,
-        "published": "2026-11-26",
-        "by": "omsta",
-        "desc": "Somewhere in September I thought I'd see if I could put some funky widgets on my screen like Dashboard used to do. And here we are. I really do hope to pass the fun programming vibe on to people (like"
+        "published": "2026-11-28",
+        "by": "eoleedi",
+        "desc": "I made Cowl to hide HDMI and DisplayPort monitor audio outputs from the Mac audio menu. It’s a small Swift menu-bar app with a CLI, using temporary EDID overrides through private macOS APIs. It’s free"
       },
       {
         "source": "hn_show",
-        "title": "Show HN: I wrote an entire Vim manual over 4 years",
-        "url": "https://news.ycombinator.com/item?id=50655868",
-        "score": 17,
-        "comments": 6,
-        "published": "2026-11-26",
-        "by": "thanato0s",
-        "desc": "I'm glad to announce that I'm releasing my new book, Learning to Play Vim. When I started using Vim more than a decade ago, I wished there was a manual out there teaching how to use this fantastic edi"
+        "title": "Show HN: A Blender-style 3D editor that runs in the browser",
+        "url": "https://news.ycombinator.com/item?id=50680096",
+        "score": 3,
+        "comments": 0,
+        "published": "2026-11-28",
+        "by": "davidnaj",
+        "desc": "Hi HN, we've been building a 3D editor that runs entirely in the browser and follows Blender's UI and shortcuts closely, so Blender users can work without installing anything. It currently supports mo"
+      },
+      {
+        "source": "hn_show",
+        "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+        "url": "https://news.ycombinator.com/item?id=50675831",
+        "score": 27,
+        "comments": 19,
+        "published": "2026-11-28",
+        "by": "nathan_f77",
+        "desc": "Hi HN! I ran into many problems when I started running lots of Claude Code sessions in parallel. I quickly ran out of usage, so I signed up for more Claude subs (which Anthropic terms allow.) Running "
       }
     ],
     "seobox": {
