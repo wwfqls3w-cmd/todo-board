@@ -1,112 +1,112 @@
 {
-  "date": "2026-12-04",
-  "fetched_at": "2026-12-04T04:46:04+08:00",
+  "date": "2026-12-05",
+  "fetched_at": "2026-12-05T04:46:04+08:00",
   "limit_per_site": 6,
   "sources": {
     "producthunt": [
       {
         "source": "producthunt",
-        "title": "VoxFusion Command Mode",
-        "url": "https://www.producthunt.com/products/voxfusion",
-        "desc": "Voice commands in any app using your local AI CLIs",
-        "published": "2026-12-02"
+        "title": "MiniMax M4",
+        "url": "https://www.producthunt.com/products/minimax",
+        "desc": "Scaling intelligence under compute constraints",
+        "published": "2026-12-03"
       },
       {
         "source": "producthunt",
-        "title": "CreateOS Sandbox OSS",
-        "url": "https://www.producthunt.com/products/createos",
-        "desc": "Open-source sandboxes for AI agents. Fast and secure.",
-        "published": "2026-12-01"
+        "title": "Mikama for Stripe",
+        "url": "https://www.producthunt.com/products/mikama-for-stripe",
+        "desc": "Turn your Stripe Dashboard into a full set of books",
+        "published": "2026-11-04"
       },
       {
         "source": "producthunt",
-        "title": "hiCreator",
-        "url": "https://www.producthunt.com/products/hicreator",
-        "desc": "Turn a product link into a signed influencer campaign",
-        "published": "2026-11-23"
+        "title": "MAI Transcribe 2.5",
+        "url": "https://www.producthunt.com/products/mai-image-2-3",
+        "desc": "Speech-to-text for 65 languages at $0.10 per audio hour",
+        "published": "2026-12-03"
       },
       {
         "source": "producthunt",
-        "title": "Rook for Agent Assurance",
-        "url": "https://www.producthunt.com/products/lambdatest",
-        "desc": "Test your AI agents across workflows, tools and actions",
-        "published": "2026-11-26"
+        "title": "Pictory",
+        "url": "https://www.producthunt.com/products/pictory",
+        "desc": "Make complete videos in Pictory, Claude, or ChatGPT",
+        "published": "2026-11-27"
       },
       {
         "source": "producthunt",
-        "title": "Reverbot",
-        "url": "https://www.producthunt.com/products/reverbot",
-        "desc": "Voice assistant that answers in your earbuds, hands-free",
-        "published": "2026-12-02"
+        "title": "Doodle 1.0 for Windows",
+        "url": "https://www.producthunt.com/products/doodle-5",
+        "desc": "Talk into any app, get meeting notes, grow new skills",
+        "published": "2026-12-03"
       },
       {
         "source": "producthunt",
-        "title": "athletedata MCP",
-        "url": "https://www.producthunt.com/products/athletedata-mcp",
-        "desc": "Garmin, WHOOP and 40+ apps, all inside Claude and ChatGPT",
-        "published": "2026-11-30"
+        "title": "finerd split",
+        "url": "https://www.producthunt.com/products/finerd-split",
+        "desc": "An AI agent for splitting expenses in your group chat",
+        "published": "2026-11-27"
       }
     ],
     "hn_show": [
       {
         "source": "hn_show",
-        "title": "Show HN: ArkType 3.0 – Set-theoretic precompiled TS validator",
-        "url": "https://news.ycombinator.com/item?id=50749041",
-        "score": 17,
+        "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+        "url": "https://news.ycombinator.com/item?id=50762625",
+        "score": 150,
+        "comments": 70,
+        "published": "2026-12-04",
+        "by": "deyvium",
+        "desc": "Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust. Pandoc ships as a 195 MB binary, and producing PDFs usually requires installing gigabytes of TeX Live. Weavon is a single"
+      },
+      {
+        "source": "hn_show",
+        "title": "Show HN: Plastic disk force chain simulator",
+        "url": "https://news.ycombinator.com/item?id=50765469",
+        "score": 7,
         "comments": 1,
-        "published": "2026-12-03",
-        "by": "ssalbdivad",
-        "desc": "ibrary author here! since our last major release, agentic dev has drastically shifted the trade offs between a purely dynamic library import and an extra build step that can optimize bundle size and s"
+        "published": "2026-12-04",
+        "by": "qtk8",
+        "desc": "I watched a video from Steve Mould about how stresses in plastic disk can be visualized with a polarizer filter and decided to work with codex and gemini to create a webapp that shows the process. You"
+      },
+      {
+        "source": "hn_show",
+        "title": "Show HN: Pushq – MIT-licensed, self-hostable alternative to BullMQ, GCP Task",
+        "url": "https://news.ycombinator.com/item?id=50764740",
+        "score": 4,
+        "comments": 0,
+        "published": "2026-12-04",
+        "by": "spidi123q",
+        "desc": ""
+      },
+      {
+        "source": "hn_show",
+        "title": "Show HN: My little VHS digitization project that turned into a family archive",
+        "url": "https://news.ycombinator.com/item?id=50763534",
+        "score": 12,
+        "comments": 4,
+        "published": "2026-12-04",
+        "by": "installer",
+        "desc": "Thirty-one hours of my family's home videos, and no idea where to start. So I built something to watch them for me."
+      },
+      {
+        "source": "hn_show",
+        "title": "Show HN: Are we post-quantum? Check your site's TLS",
+        "url": "https://news.ycombinator.com/item?id=50763478",
+        "score": 8,
+        "comments": 1,
+        "published": "2026-12-04",
+        "by": "matanyall",
+        "desc": ""
       },
       {
         "source": "hn_show",
         "title": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
         "url": "https://news.ycombinator.com/item?id=50706368",
-        "score": 149,
-        "comments": 46,
+        "score": 264,
+        "comments": 68,
         "published": "2026-11-30",
         "by": "chanmeng",
         "desc": ""
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
-        "url": "https://news.ycombinator.com/item?id=50746009",
-        "score": 96,
-        "comments": 34,
-        "published": "2026-12-03",
-        "by": "zener79",
-        "desc": ""
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
-        "url": "https://news.ycombinator.com/item?id=50742379",
-        "score": 230,
-        "comments": 71,
-        "published": "2026-12-03",
-        "by": "nonadhocproblem",
-        "desc": ""
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: Simulating a 1975 dungeon board game to fix its class balance",
-        "url": "https://news.ycombinator.com/item?id=50706875",
-        "score": 100,
-        "comments": 41,
-        "published": "2026-11-30",
-        "by": "someben",
-        "desc": ""
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: Even More Gestures – Mac trackpad gestures with presets for 60 apps",
-        "url": "https://news.ycombinator.com/item?id=50747906",
-        "score": 10,
-        "comments": 4,
-        "published": "2026-12-03",
-        "by": "parterburn",
-        "desc": "Hey HN...I'm Paul Arterburn and I've been dabbling in software for a few decades now. I built this tool to scratch my own itch: after relying so heavily on BetterTouchTool and spending so much time se"
       }
     ],
     "seobox": {
