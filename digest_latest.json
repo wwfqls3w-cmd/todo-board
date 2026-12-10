@@ -1,112 +1,112 @@
 {
-  "date": "2026-12-08",
-  "fetched_at": "2026-12-08T04:45:45+08:00",
+  "date": "2026-12-10",
+  "fetched_at": "2026-12-10T10:25:48+08:00",
   "limit_per_site": 6,
   "sources": {
     "producthunt": [
       {
         "source": "producthunt",
-        "title": "Gemini 4 Live & Live Translate",
-        "url": "https://www.producthunt.com/products/gemini-6",
-        "desc": "Faster live voice AI and speech translation in 70+ languages",
-        "published": "2026-12-02"
+        "title": "Switch AI",
+        "url": "https://www.producthunt.com/products/switch-11",
+        "desc": "Your AI agents are now teammates in Slack or Teams",
+        "published": "2026-11-09"
       },
       {
         "source": "producthunt",
-        "title": "Motn 2.0",
-        "url": "https://www.producthunt.com/products/motn-ai",
-        "desc": "Make video ads in Claude & ChatGPT, edit them on a canvas",
-        "published": "2026-12-05"
+        "title": "Fencer Intel",
+        "url": "https://www.producthunt.com/products/fencer-intel",
+        "desc": "Find exploited vulnerabilities in your dependencies, free",
+        "published": "2026-12-07"
       },
       {
         "source": "producthunt",
-        "title": "Featurebase",
-        "url": "https://www.producthunt.com/products/featurebase",
-        "desc": "All your customer-facing tools in one place",
-        "published": "2026-12-03"
+        "title": "Career Visibility Report by Trove",
+        "url": "https://www.producthunt.com/products/career-visibility-report-by-trove",
+        "desc": "See what AI tells people about you for free",
+        "published": "2026-12-08"
       },
       {
         "source": "producthunt",
-        "title": "OpenBase by Afterfault",
-        "url": "https://www.producthunt.com/products/openbase-by-afterfault",
-        "desc": "Browser infrastructure for AI agents",
-        "published": "2026-12-06"
+        "title": "Mina 2.0",
+        "url": "https://www.producthunt.com/products/mina-meeting-assistant",
+        "desc": "AI sales teammate that works the whole call with your reps",
+        "published": "2026-12-04"
       },
       {
         "source": "producthunt",
-        "title": "Human Context MCP",
-        "url": "https://www.producthunt.com/products/socialprofiler",
-        "desc": "Insights & icebreakers for every contact from Socialprofiler",
-        "published": "2026-11-29"
+        "title": "Cora by Canva",
+        "url": "https://www.producthunt.com/products/canva",
+        "desc": "Canva's AI agent that builds whole projects, fully editable",
+        "published": "2026-12-08"
       },
       {
         "source": "producthunt",
-        "title": "HelpRange",
-        "url": "https://www.producthunt.com/products/helprange",
-        "desc": "Let buyers ask their own AI about your data room",
-        "published": "2026-12-06"
+        "title": "Nano Banana 3",
+        "url": "https://www.producthunt.com/products/nano-banana-3-6",
+        "desc": "Google's image model with 8K output, transparency and layers",
+        "published": "2026-12-08"
       }
     ],
     "hn_show": [
       {
         "source": "hn_show",
-        "title": "Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)",
-        "url": "https://news.ycombinator.com/item?id=50774390",
-        "score": 17,
+        "title": "Show HN: Canaryfile. Post-quantum E2EE file sending",
+        "url": "https://news.ycombinator.com/item?id=50831784",
+        "score": 9,
         "comments": 2,
-        "published": "2026-12-05",
-        "by": "lemonmint",
-        "desc": "Hi HackerNews, I'm the author of gvx. I created gvx to execute Linux containers on macOS, Windows, Linux, and Android inside a unprivileged process. It runs gVisor's Sentry application kernel in users"
+        "published": "2026-12-10",
+        "by": "flood1980",
+        "desc": "For the curious and the paranoid. Encrypted on your device with AES-256-GCM. Hybrid ML-KEM + X25519 protects the file key."
       },
       {
         "source": "hn_show",
-        "title": "Show HN: A map of where your savings would last a lifetime",
-        "url": "https://news.ycombinator.com/item?id=50798894",
-        "score": 7,
+        "title": "Show HN: A modeling kernel for architecture based on paper surfaces, built solo",
+        "url": "https://news.ycombinator.com/item?id=50822260",
+        "score": 14,
         "comments": 3,
-        "published": "2026-12-07",
-        "by": "theMamu",
-        "desc": ""
+        "published": "2026-12-09",
+        "by": "johnbacus",
+        "desc": "Hi HN, My name is John, and I made a new geometry kernel specifically for architectural designers. I built it on my own over the last year, with a lot of help from coding agents. It is 100% TypeScript"
       },
       {
         "source": "hn_show",
-        "title": "Show HN: How to Master Sales in the Shortest Time?",
-        "url": "https://news.ycombinator.com/item?id=50800174",
+        "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+        "url": "https://news.ycombinator.com/item?id=50807506",
+        "score": 192,
+        "comments": 33,
+        "published": "2026-12-08",
+        "by": "danybittel",
+        "desc": "Setup: https://x.com/DanyBittel/status/2097631968401777102 Morpho Achilles: https://superspl.at/scene/f51d32be Morpho Rhetenor: Helena: https://superspl.at/scene/e9214ff8 Morpho Telemachus: https://su"
+      },
+      {
+        "source": "hn_show",
+        "title": "Show HN: Deadlock-free 3D assembly planner in WebGL for modular climbing frames",
+        "url": "https://news.ycombinator.com/item?id=50829595",
         "score": 2,
         "comments": 0,
-        "published": "2026-12-07",
-        "by": "therawlogs",
+        "published": "2026-12-09",
+        "by": "anyuandong",
         "desc": ""
       },
       {
         "source": "hn_show",
-        "title": "Show HN: Low-Poly Version of Helsinki",
-        "url": "https://news.ycombinator.com/item?id=50792969",
-        "score": 125,
-        "comments": 37,
-        "published": "2026-12-07",
-        "by": "wyozi",
-        "desc": "After getting inspired by the breadth of open data available by the city of Helsinki (like https://www.hel.fi/en/decision-making/information-on-helsink... ), I decided to make a small project renderin"
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: Podwire – help local agents connect Colab/pod easier with E2EE",
-        "url": "https://news.ycombinator.com/item?id=50799666",
-        "score": 2,
-        "comments": 0,
-        "published": "2026-12-07",
-        "by": "chaosprint",
+        "title": "Show HN: Kudzu, a free open-source Mac text expander and clipboard history",
+        "url": "https://news.ycombinator.com/item?id=50829046",
+        "score": 4,
+        "comments": 1,
+        "published": "2026-12-09",
+        "by": "Stringsaeed",
         "desc": ""
       },
       {
         "source": "hn_show",
-        "title": "Show HN: Whois Client with RDAP Support",
-        "url": "https://news.ycombinator.com/item?id=50799216",
-        "score": 2,
-        "comments": 0,
-        "published": "2026-12-07",
-        "by": "rmoriz",
-        "desc": ""
+        "title": "Show HN: Clx 0.6 – Lua native compiler passes Lua 5.5.1 test suite",
+        "url": "https://news.ycombinator.com/item?id=50782864",
+        "score": 99,
+        "comments": 33,
+        "published": "2026-12-06",
+        "by": "_samt_",
+        "desc": "Hi all, Clx 0.6.0 is out. It's an ahead-of-time Lua 5.5 native compiler that produce standalone native executables, object files, or static libraries. The main highlight in 0.6.0 is that clx now pass "
       }
     ],
     "seobox": {
