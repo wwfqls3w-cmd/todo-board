@@ -1,112 +1,112 @@
 {
-  "date": "2026-12-10",
-  "fetched_at": "2026-12-10T10:25:48+08:00",
+  "date": "2026-12-11",
+  "fetched_at": "2026-12-11T04:46:25+08:00",
   "limit_per_site": 6,
   "sources": {
     "producthunt": [
       {
         "source": "producthunt",
-        "title": "Switch AI",
-        "url": "https://www.producthunt.com/products/switch-11",
-        "desc": "Your AI agents are now teammates in Slack or Teams",
-        "published": "2026-11-09"
+        "title": "Paranormal Activity Monitor",
+        "url": "https://www.producthunt.com/products/paranormal-activity-monitor",
+        "desc": "Kill what your agent left running on your Mac.",
+        "published": "2026-12-09"
       },
       {
         "source": "producthunt",
-        "title": "Fencer Intel",
-        "url": "https://www.producthunt.com/products/fencer-intel",
-        "desc": "Find exploited vulnerabilities in your dependencies, free",
-        "published": "2026-12-07"
+        "title": "Dicta",
+        "url": "https://www.producthunt.com/products/dicta-2",
+        "desc": "Local dictation with voice triggers for custom actions",
+        "published": "2026-12-09"
       },
       {
         "source": "producthunt",
-        "title": "Career Visibility Report by Trove",
-        "url": "https://www.producthunt.com/products/career-visibility-report-by-trove",
-        "desc": "See what AI tells people about you for free",
-        "published": "2026-12-08"
+        "title": "SendMQ",
+        "url": "https://www.producthunt.com/products/sendmq",
+        "desc": "One API for background jobs and webhooks",
+        "published": "2026-12-09"
       },
       {
         "source": "producthunt",
-        "title": "Mina 2.0",
-        "url": "https://www.producthunt.com/products/mina-meeting-assistant",
-        "desc": "AI sales teammate that works the whole call with your reps",
-        "published": "2026-12-04"
+        "title": "baton",
+        "url": "https://www.producthunt.com/products/baton-10",
+        "desc": "Keep coding when one Claude subscription runs out",
+        "published": "2026-12-09"
       },
       {
         "source": "producthunt",
-        "title": "Cora by Canva",
-        "url": "https://www.producthunt.com/products/canva",
-        "desc": "Canva's AI agent that builds whole projects, fully editable",
-        "published": "2026-12-08"
+        "title": "Laminary",
+        "url": "https://www.producthunt.com/products/laminary",
+        "desc": "Each team's AI sees pending, in progress, and complete code",
+        "published": "2026-12-09"
       },
       {
         "source": "producthunt",
-        "title": "Nano Banana 3",
-        "url": "https://www.producthunt.com/products/nano-banana-3-6",
-        "desc": "Google's image model with 8K output, transparency and layers",
-        "published": "2026-12-08"
+        "title": "camelRun by camelAI",
+        "url": "https://www.producthunt.com/products/camelai",
+        "desc": "Spin up reliable AI agents fast. Any model. $0 when idle.",
+        "published": "2026-12-09"
       }
     ],
     "hn_show": [
       {
         "source": "hn_show",
-        "title": "Show HN: Canaryfile. Post-quantum E2EE file sending",
-        "url": "https://news.ycombinator.com/item?id=50831784",
-        "score": 9,
-        "comments": 2,
+        "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
+        "url": "https://news.ycombinator.com/item?id=50840628",
+        "score": 37,
+        "comments": 29,
         "published": "2026-12-10",
-        "by": "flood1980",
-        "desc": "For the curious and the paranoid. Encrypted on your device with AES-256-GCM. Hybrid ML-KEM + X25519 protects the file key."
+        "by": "atarus",
+        "desc": "Hi HN, I am Tarush, CEO of Cekura and we are working on voice AI benchmarks. We have been running evals for leading voice AI teams for the last 2 years and when we looked through our customer notes - "
       },
       {
         "source": "hn_show",
-        "title": "Show HN: A modeling kernel for architecture based on paper surfaces, built solo",
-        "url": "https://news.ycombinator.com/item?id=50822260",
-        "score": 14,
-        "comments": 3,
-        "published": "2026-12-09",
-        "by": "johnbacus",
-        "desc": "Hi HN, My name is John, and I made a new geometry kernel specifically for architectural designers. I built it on my own over the last year, with a lot of help from coding agents. It is 100% TypeScript"
+        "title": "Show HN: Graph Quest",
+        "url": "https://news.ycombinator.com/item?id=50843554",
+        "score": 3,
+        "comments": 1,
+        "published": "2026-12-10",
+        "by": "gst_dusky",
+        "desc": "I had a lot of trouble managing multiple agents so I tried to solve that while building something fun. You can also add sprites from your favorite games (personal use only; the repo ships with a CC0 p"
       },
       {
         "source": "hn_show",
-        "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
-        "url": "https://news.ycombinator.com/item?id=50807506",
-        "score": 192,
-        "comments": 33,
-        "published": "2026-12-08",
-        "by": "danybittel",
-        "desc": "Setup: https://x.com/DanyBittel/status/2097631968401777102 Morpho Achilles: https://superspl.at/scene/f51d32be Morpho Rhetenor: Helena: https://superspl.at/scene/e9214ff8 Morpho Telemachus: https://su"
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: Deadlock-free 3D assembly planner in WebGL for modular climbing frames",
-        "url": "https://news.ycombinator.com/item?id=50829595",
+        "title": "Show HN: VS Code in Apple App Store",
+        "url": "https://news.ycombinator.com/item?id=50843321",
         "score": 2,
         "comments": 0,
-        "published": "2026-12-09",
-        "by": "anyuandong",
+        "published": "2026-12-10",
+        "by": "amlug",
         "desc": ""
       },
       {
         "source": "hn_show",
-        "title": "Show HN: Kudzu, a free open-source Mac text expander and clipboard history",
-        "url": "https://news.ycombinator.com/item?id=50829046",
-        "score": 4,
-        "comments": 1,
-        "published": "2026-12-09",
-        "by": "Stringsaeed",
-        "desc": ""
+        "title": "Show HN: Simulate GitLab pipeline creation and job processing",
+        "url": "https://news.ycombinator.com/item?id=50843203",
+        "score": 2,
+        "comments": 0,
+        "published": "2026-12-10",
+        "by": "danangReader",
+        "desc": "I need a tool to simulate gitlab pipelines events and jobs process. It's too slow and painful to edit and guess on their UI. Even coding agent is not always getting the right. So I \"AI\" the tool and t"
       },
       {
         "source": "hn_show",
-        "title": "Show HN: Clx 0.6 – Lua native compiler passes Lua 5.5.1 test suite",
-        "url": "https://news.ycombinator.com/item?id=50782864",
-        "score": 99,
-        "comments": 33,
-        "published": "2026-12-06",
-        "by": "_samt_",
-        "desc": "Hi all, Clx 0.6.0 is out. It's an ahead-of-time Lua 5.5 native compiler that produce standalone native executables, object files, or static libraries. The main highlight in 0.6.0 is that clx now pass "
+        "title": "Show HN: Pqcard: post-quantum SSH keys on a USB smart card",
+        "url": "https://news.ycombinator.com/item?id=50843043",
+        "score": 2,
+        "comments": 2,
+        "published": "2026-12-10",
+        "by": "warenhor",
+        "desc": "I've put together this project over a weekend. It's based on pico-openpgp and extends it to support PQC composite algos supported by OpenSSH. I think the most interesting part is that, since I only ha"
+      },
+      {
+        "source": "hn_show",
+        "title": "Show HN: I made a VHS video effect app that simulates real tape and signal wear",
+        "url": "https://news.ycombinator.com/item?id=50842679",
+        "score": 2,
+        "comments": 0,
+        "published": "2026-12-10",
+        "by": "gdubs",
+        "desc": "Hi everyone! I have often found myself wanting to apply a retro look to some footage, and wanted something with more control and a more authentic feel. So I created VHS Effect: 80s Retro Video [1] for"
       }
     ],
     "seobox": {
