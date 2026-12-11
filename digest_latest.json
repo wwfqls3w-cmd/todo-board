@@ -1,112 +1,112 @@
 {
-  "date": "2026-12-11",
-  "fetched_at": "2026-12-11T04:46:25+08:00",
+  "date": "2026-12-12",
+  "fetched_at": "2026-12-12T04:46:31+08:00",
   "limit_per_site": 6,
   "sources": {
     "producthunt": [
       {
         "source": "producthunt",
-        "title": "Paranormal Activity Monitor",
-        "url": "https://www.producthunt.com/products/paranormal-activity-monitor",
-        "desc": "Kill what your agent left running on your Mac.",
+        "title": "Vibe Kids",
+        "url": "https://www.producthunt.com/products/vibe-kids",
+        "desc": "Vibe coding for kids: make games & teach AI, 5-12 year olds",
+        "published": "2026-12-10"
+      },
+      {
+        "source": "producthunt",
+        "title": "Brandfetch for ChatGPT",
+        "url": "https://www.producthunt.com/products/brandfetch",
+        "desc": "Real logos, colors, and fonts of 50M+ brands, in ChatGPT",
+        "published": "2026-12-10"
+      },
+      {
+        "source": "producthunt",
+        "title": "Claude Explore",
+        "url": "https://www.producthunt.com/products/claude-explore",
+        "desc": "Find, remix, and share what people make with Claude",
         "published": "2026-12-09"
       },
       {
         "source": "producthunt",
-        "title": "Dicta",
-        "url": "https://www.producthunt.com/products/dicta-2",
-        "desc": "Local dictation with voice triggers for custom actions",
-        "published": "2026-12-09"
+        "title": "Altertable.ai",
+        "url": "https://www.producthunt.com/products/altertable",
+        "desc": "The agentic platform that puts your company data to work",
+        "published": "2026-12-01"
       },
       {
         "source": "producthunt",
-        "title": "SendMQ",
-        "url": "https://www.producthunt.com/products/sendmq",
-        "desc": "One API for background jobs and webhooks",
-        "published": "2026-12-09"
+        "title": "Claude Duet",
+        "url": "https://www.producthunt.com/products/claude",
+        "desc": "Proactive AI agent for work",
+        "published": "2026-12-10"
       },
       {
         "source": "producthunt",
-        "title": "baton",
-        "url": "https://www.producthunt.com/products/baton-10",
-        "desc": "Keep coding when one Claude subscription runs out",
-        "published": "2026-12-09"
-      },
-      {
-        "source": "producthunt",
-        "title": "Laminary",
-        "url": "https://www.producthunt.com/products/laminary",
-        "desc": "Each team's AI sees pending, in progress, and complete code",
-        "published": "2026-12-09"
-      },
-      {
-        "source": "producthunt",
-        "title": "camelRun by camelAI",
-        "url": "https://www.producthunt.com/products/camelai",
-        "desc": "Spin up reliable AI agents fast. Any model. $0 when idle.",
-        "published": "2026-12-09"
+        "title": "Qwen-SVG",
+        "url": "https://www.producthunt.com/products/qwen4-max-preview",
+        "desc": "Unified Vision, Language & Audio Generation Through Code",
+        "published": "2026-12-10"
       }
     ],
     "hn_show": [
       {
         "source": "hn_show",
+        "title": "Show HN: GitHub Unwrapped – any GitHub profile as an animated story, no login",
+        "url": "https://news.ycombinator.com/item?id=50854266",
+        "score": 39,
+        "comments": 21,
+        "published": "2026-12-11",
+        "by": "nikhils4",
+        "desc": ""
+      },
+      {
+        "source": "hn_show",
+        "title": "Show HN: Kavero Studio – Open-source design canvas where you own everything",
+        "url": "https://news.ycombinator.com/item?id=50858219",
+        "score": 2,
+        "comments": 0,
+        "published": "2026-12-11",
+        "by": "Arnob1998",
+        "desc": "Hey HN, Redwan here, While working on my previous startup working on social media and marketing took away a lot of time from our team. I built scrappy automation workflows which helped our company's L"
+      },
+      {
+        "source": "hn_show",
+        "title": "Show HN: Danish public transport isochrones computed in the browser",
+        "url": "https://news.ycombinator.com/item?id=50839235",
+        "score": 45,
+        "comments": 7,
+        "published": "2026-12-10",
+        "by": "aubryio",
+        "desc": "After the Swiss version, thought it would be relevant to port for other countries, starting with the danish version. It's powered by an open-source in-browser transit routing lib that I wrote a few ye"
+      },
+      {
+        "source": "hn_show",
+        "title": "Show HN: I scored 12k stays near national parks for dark skies and quiet",
+        "url": "https://news.ycombinator.com/item?id=50853546",
+        "score": 10,
+        "comments": 2,
+        "published": "2026-12-11",
+        "by": "dubovetzky",
+        "desc": ""
+      },
+      {
+        "source": "hn_show",
         "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
         "url": "https://news.ycombinator.com/item?id=50840628",
-        "score": 37,
-        "comments": 29,
+        "score": 80,
+        "comments": 44,
         "published": "2026-12-10",
         "by": "atarus",
         "desc": "Hi HN, I am Tarush, CEO of Cekura and we are working on voice AI benchmarks. We have been running evals for leading voice AI teams for the last 2 years and when we looked through our customer notes - "
       },
       {
         "source": "hn_show",
-        "title": "Show HN: Graph Quest",
-        "url": "https://news.ycombinator.com/item?id=50843554",
+        "title": "Show HN: 50-state LLC vs. S-Corp break-even calculator (with CA/NYC/DC traps)",
+        "url": "https://news.ycombinator.com/item?id=50855690",
         "score": 3,
-        "comments": 1,
-        "published": "2026-12-10",
-        "by": "gst_dusky",
-        "desc": "I had a lot of trouble managing multiple agents so I tried to solve that while building something fun. You can also add sprites from your favorite games (personal use only; the repo ships with a CC0 p"
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: VS Code in Apple App Store",
-        "url": "https://news.ycombinator.com/item?id=50843321",
-        "score": 2,
         "comments": 0,
-        "published": "2026-12-10",
-        "by": "amlug",
+        "published": "2026-12-11",
+        "by": "garfieldmedia",
         "desc": ""
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: Simulate GitLab pipeline creation and job processing",
-        "url": "https://news.ycombinator.com/item?id=50843203",
-        "score": 2,
-        "comments": 0,
-        "published": "2026-12-10",
-        "by": "danangReader",
-        "desc": "I need a tool to simulate gitlab pipelines events and jobs process. It's too slow and painful to edit and guess on their UI. Even coding agent is not always getting the right. So I \"AI\" the tool and t"
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: Pqcard: post-quantum SSH keys on a USB smart card",
-        "url": "https://news.ycombinator.com/item?id=50843043",
-        "score": 2,
-        "comments": 2,
-        "published": "2026-12-10",
-        "by": "warenhor",
-        "desc": "I've put together this project over a weekend. It's based on pico-openpgp and extends it to support PQC composite algos supported by OpenSSH. I think the most interesting part is that, since I only ha"
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: I made a VHS video effect app that simulates real tape and signal wear",
-        "url": "https://news.ycombinator.com/item?id=50842679",
-        "score": 2,
-        "comments": 0,
-        "published": "2026-12-10",
-        "by": "gdubs",
-        "desc": "Hi everyone! I have often found myself wanting to apply a retro look to some footage, and wanted something with more control and a more authentic feel. So I created VHS Effect: 80s Retro Video [1] for"
       }
     ],
     "seobox": {
