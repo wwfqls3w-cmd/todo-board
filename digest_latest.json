@@ -1,112 +1,112 @@
 {
-  "date": "2026-12-12",
-  "fetched_at": "2026-12-12T04:46:31+08:00",
+  "date": "2026-12-13",
+  "fetched_at": "2026-12-13T04:46:06+08:00",
   "limit_per_site": 6,
   "sources": {
     "producthunt": [
       {
         "source": "producthunt",
-        "title": "Vibe Kids",
-        "url": "https://www.producthunt.com/products/vibe-kids",
-        "desc": "Vibe coding for kids: make games & teach AI, 5-12 year olds",
-        "published": "2026-12-10"
+        "title": "GPT-6.3 Astra",
+        "url": "https://www.producthunt.com/products/openai",
+        "desc": "OpenAI's new flagship that sees, hears and works for hours",
+        "published": "2026-12-11"
       },
       {
         "source": "producthunt",
-        "title": "Brandfetch for ChatGPT",
-        "url": "https://www.producthunt.com/products/brandfetch",
-        "desc": "Real logos, colors, and fonts of 50M+ brands, in ChatGPT",
-        "published": "2026-12-10"
+        "title": "SoloRiff",
+        "url": "https://www.producthunt.com/products/soloriff",
+        "desc": "Proactive AI sales agent finds leads, runs demos, wins deals",
+        "published": "2026-12-11"
       },
       {
         "source": "producthunt",
-        "title": "Claude Explore",
-        "url": "https://www.producthunt.com/products/claude-explore",
-        "desc": "Find, remix, and share what people make with Claude",
-        "published": "2026-12-09"
+        "title": "Hipshot",
+        "url": "https://www.producthunt.com/products/hipshot",
+        "desc": "A waist-level camera for iPhone Duo",
+        "published": "2026-12-06"
       },
       {
         "source": "producthunt",
-        "title": "Altertable.ai",
-        "url": "https://www.producthunt.com/products/altertable",
-        "desc": "The agentic platform that puts your company data to work",
-        "published": "2026-12-01"
+        "title": "Zetdva",
+        "url": "https://www.producthunt.com/products/zetdva",
+        "desc": "Heart rate zones on the iPhone Lock Screen, no watch needed",
+        "published": "2026-12-07"
       },
       {
         "source": "producthunt",
-        "title": "Claude Duet",
-        "url": "https://www.producthunt.com/products/claude",
-        "desc": "Proactive AI agent for work",
-        "published": "2026-12-10"
+        "title": "Tappla",
+        "url": "https://www.producthunt.com/products/tappla",
+        "desc": "Your own TV apps from the video you already have",
+        "published": "2026-11-26"
       },
       {
         "source": "producthunt",
-        "title": "Qwen-SVG",
-        "url": "https://www.producthunt.com/products/qwen4-max-preview",
-        "desc": "Unified Vision, Language & Audio Generation Through Code",
-        "published": "2026-12-10"
+        "title": "PdfMaker",
+        "url": "https://www.producthunt.com/products/pdfmaker",
+        "desc": "Turn HTML and CSS into print-ready CMYK PDF/X files",
+        "published": "2026-12-07"
       }
     ],
     "hn_show": [
       {
         "source": "hn_show",
-        "title": "Show HN: GitHub Unwrapped – any GitHub profile as an animated story, no login",
-        "url": "https://news.ycombinator.com/item?id=50854266",
-        "score": 39,
-        "comments": 21,
-        "published": "2026-12-11",
-        "by": "nikhils4",
+        "title": "Show HN: Building a peer to peer \"internet\"",
+        "url": "https://news.ycombinator.com/item?id=50864434",
+        "score": 172,
+        "comments": 101,
+        "published": "2026-12-12",
+        "by": "plainprince",
         "desc": ""
       },
       {
         "source": "hn_show",
-        "title": "Show HN: Kavero Studio – Open-source design canvas where you own everything",
-        "url": "https://news.ycombinator.com/item?id=50858219",
-        "score": 2,
-        "comments": 0,
-        "published": "2026-12-11",
-        "by": "Arnob1998",
-        "desc": "Hey HN, Redwan here, While working on my previous startup working on social media and marketing took away a lot of time from our team. I built scrappy automation workflows which helped our company's L"
+        "title": "Show HN: Turning an old iPad into an always-on wall dashboard",
+        "url": "https://news.ycombinator.com/item?id=50863119",
+        "score": 25,
+        "comments": 10,
+        "published": "2026-12-12",
+        "by": "hzqtc",
+        "desc": "Hi HN! I built this because I had an old 2013 iPad mini 2 stuck on iOS 12.5.7 that still had a great Retina screen. The blog post walks through the open-source web version (Glance — Preact compiled do"
       },
       {
         "source": "hn_show",
-        "title": "Show HN: Danish public transport isochrones computed in the browser",
-        "url": "https://news.ycombinator.com/item?id=50839235",
-        "score": 45,
-        "comments": 7,
-        "published": "2026-12-10",
-        "by": "aubryio",
-        "desc": "After the Swiss version, thought it would be relevant to port for other countries, starting with the danish version. It's powered by an open-source in-browser transit routing lib that I wrote a few ye"
+        "title": "Show HN: OiaPeda, a tiny jukebox on your home WiFi",
+        "url": "https://news.ycombinator.com/item?id=50868442",
+        "score": 12,
+        "comments": 8,
+        "published": "2026-12-12",
+        "by": "vcarrico",
+        "desc": "Just a one-prompt vibecoded script that I'm using with my wife as we work in the same room. edit: junkbox -> jukebox lol"
       },
       {
         "source": "hn_show",
-        "title": "Show HN: I scored 12k stays near national parks for dark skies and quiet",
-        "url": "https://news.ycombinator.com/item?id=50853546",
-        "score": 10,
-        "comments": 2,
-        "published": "2026-12-11",
-        "by": "dubovetzky",
+        "title": "Show HN: Hacker News Power Tools",
+        "url": "https://news.ycombinator.com/item?id=50867755",
+        "score": 20,
+        "comments": 3,
+        "published": "2026-12-12",
+        "by": "veeragoni",
+        "desc": "I built this because its fun and useful. I hope many of you found it useful as well (pre-reqsuisite: Tampermonkey) dark theme AI Summaries using in built-browser AI or ChatPanel thread insights (links"
+      },
+      {
+        "source": "hn_show",
+        "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
+        "url": "https://news.ycombinator.com/item?id=50865651",
+        "score": 73,
+        "comments": 24,
+        "published": "2026-12-12",
+        "by": "azzurriii",
         "desc": ""
       },
       {
         "source": "hn_show",
-        "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
-        "url": "https://news.ycombinator.com/item?id=50840628",
-        "score": 80,
-        "comments": 44,
-        "published": "2026-12-10",
-        "by": "atarus",
-        "desc": "Hi HN, I am Tarush, CEO of Cekura and we are working on voice AI benchmarks. We have been running evals for leading voice AI teams for the last 2 years and when we looked through our customer notes - "
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: 50-state LLC vs. S-Corp break-even calculator (with CA/NYC/DC traps)",
-        "url": "https://news.ycombinator.com/item?id=50855690",
-        "score": 3,
-        "comments": 0,
-        "published": "2026-12-11",
-        "by": "garfieldmedia",
-        "desc": ""
+        "title": "Show HN: No Slop UI",
+        "url": "https://news.ycombinator.com/item?id=50865101",
+        "score": 21,
+        "comments": 8,
+        "published": "2026-12-12",
+        "by": "LeoStehlik",
+        "desc": "My frustration with sloppy UIs done by (mostly) by ai agents I use, but also by myself because I'm anything but a great UI designer, led me to create this skill. What it does exactly you can see in th"
       }
     ],
     "seobox": {
