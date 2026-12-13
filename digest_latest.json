@@ -1,109 +1,109 @@
 {
-  "date": "2026-12-13",
-  "fetched_at": "2026-12-13T04:46:06+08:00",
+  "date": "2026-12-14",
+  "fetched_at": "2026-12-14T04:46:14+08:00",
   "limit_per_site": 6,
   "sources": {
     "producthunt": [
       {
         "source": "producthunt",
-        "title": "GPT-6.3 Astra",
-        "url": "https://www.producthunt.com/products/openai",
-        "desc": "OpenAI's new flagship that sees, hears and works for hours",
+        "title": "CabinCRM",
+        "url": "https://www.producthunt.com/products/cabincrm",
+        "desc": "A simple CRM that lives on your Mac. Pay once",
+        "published": "2026-12-12"
+      },
+      {
+        "source": "producthunt",
+        "title": "ArtifactKit",
+        "url": "https://www.producthunt.com/products/artifactkit",
+        "desc": "One home for the artifacts you make with any AI agent",
+        "published": "2026-12-04"
+      },
+      {
+        "source": "producthunt",
+        "title": "Free AI Mastering",
+        "url": "https://www.producthunt.com/products/free-ai-mastering",
+        "desc": "AI mastering that runs in your browser – no upload to master",
         "published": "2026-12-11"
       },
       {
         "source": "producthunt",
-        "title": "SoloRiff",
-        "url": "https://www.producthunt.com/products/soloriff",
-        "desc": "Proactive AI sales agent finds leads, runs demos, wins deals",
+        "title": "Aucert",
+        "url": "https://www.producthunt.com/products/aucert",
+        "desc": "AI experts that test your mobile app on every build",
         "published": "2026-12-11"
       },
       {
         "source": "producthunt",
-        "title": "Hipshot",
-        "url": "https://www.producthunt.com/products/hipshot",
-        "desc": "A waist-level camera for iPhone Duo",
-        "published": "2026-12-06"
+        "title": "Kite",
+        "url": "https://www.producthunt.com/products/kite-14",
+        "desc": "A calm, private, sidebar-first browser for Mac",
+        "published": "2026-12-12"
       },
       {
         "source": "producthunt",
-        "title": "Zetdva",
-        "url": "https://www.producthunt.com/products/zetdva",
-        "desc": "Heart rate zones on the iPhone Lock Screen, no watch needed",
-        "published": "2026-12-07"
-      },
-      {
-        "source": "producthunt",
-        "title": "Tappla",
-        "url": "https://www.producthunt.com/products/tappla",
-        "desc": "Your own TV apps from the video you already have",
-        "published": "2026-11-26"
-      },
-      {
-        "source": "producthunt",
-        "title": "PdfMaker",
-        "url": "https://www.producthunt.com/products/pdfmaker",
-        "desc": "Turn HTML and CSS into print-ready CMYK PDF/X files",
-        "published": "2026-12-07"
+        "title": "Collections",
+        "url": "https://www.producthunt.com/products/collections-2",
+        "desc": "A private media library that makes zero network requests",
+        "published": "2026-11-17"
       }
     ],
     "hn_show": [
       {
         "source": "hn_show",
-        "title": "Show HN: Building a peer to peer \"internet\"",
-        "url": "https://news.ycombinator.com/item?id=50864434",
-        "score": 172,
-        "comments": 101,
-        "published": "2026-12-12",
-        "by": "plainprince",
+        "title": "Show HN: A mashup between array-oriented lang and Korean Hangul",
+        "url": "https://news.ycombinator.com/item?id=50809004",
+        "score": 92,
+        "comments": 30,
+        "published": "2026-12-08",
+        "by": "iamwil",
         "desc": ""
       },
       {
         "source": "hn_show",
-        "title": "Show HN: Turning an old iPad into an always-on wall dashboard",
-        "url": "https://news.ycombinator.com/item?id=50863119",
-        "score": 25,
-        "comments": 10,
-        "published": "2026-12-12",
-        "by": "hzqtc",
-        "desc": "Hi HN! I built this because I had an old 2013 iPad mini 2 stuck on iOS 12.5.7 that still had a great Retina screen. The blog post walks through the open-source web version (Glance — Preact compiled do"
+        "title": "Show HN: Historic California maps in 3D relief",
+        "url": "https://news.ycombinator.com/item?id=50880463",
+        "score": 4,
+        "comments": 1,
+        "published": "2026-12-13",
+        "by": "peekabui",
+        "desc": ""
       },
       {
         "source": "hn_show",
-        "title": "Show HN: OiaPeda, a tiny jukebox on your home WiFi",
-        "url": "https://news.ycombinator.com/item?id=50868442",
-        "score": 12,
-        "comments": 8,
-        "published": "2026-12-12",
-        "by": "vcarrico",
-        "desc": "Just a one-prompt vibecoded script that I'm using with my wife as we work in the same room. edit: junkbox -> jukebox lol"
+        "title": "Show HN: Mythra – AI Production Studio",
+        "url": "https://news.ycombinator.com/item?id=50879890",
+        "score": 2,
+        "comments": 1,
+        "published": "2026-12-13",
+        "by": "anatomist8618",
+        "desc": ""
       },
       {
         "source": "hn_show",
-        "title": "Show HN: Hacker News Power Tools",
-        "url": "https://news.ycombinator.com/item?id=50867755",
-        "score": 20,
-        "comments": 3,
-        "published": "2026-12-12",
-        "by": "veeragoni",
-        "desc": "I built this because its fun and useful. I hope many of you found it useful as well (pre-reqsuisite: Tampermonkey) dark theme AI Summaries using in built-browser AI or ChatPanel thread insights (links"
+        "title": "Show HN: Doom – 4-point affine-square key recovery and Mobius torus OPRF repair",
+        "url": "https://news.ycombinator.com/item?id=50879781",
+        "score": 2,
+        "comments": 0,
+        "published": "2026-12-13",
+        "by": "kwunnnn",
+        "desc": ""
       },
       {
         "source": "hn_show",
-        "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
-        "url": "https://news.ycombinator.com/item?id=50865651",
-        "score": 73,
-        "comments": 24,
+        "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+        "url": "https://news.ycombinator.com/item?id=50868134",
+        "score": 119,
+        "comments": 47,
         "published": "2026-12-12",
-        "by": "azzurriii",
+        "by": "tuct",
         "desc": ""
       },
       {
         "source": "hn_show",
         "title": "Show HN: No Slop UI",
         "url": "https://news.ycombinator.com/item?id=50865101",
-        "score": 21,
-        "comments": 8,
+        "score": 193,
+        "comments": 129,
         "published": "2026-12-12",
         "by": "LeoStehlik",
         "desc": "My frustration with sloppy UIs done by (mostly) by ai agents I use, but also by myself because I'm anything but a great UI designer, led me to create this skill. What it does exactly you can see in th"
