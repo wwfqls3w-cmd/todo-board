@@ -1,111 +1,111 @@
 {
-  "date": "2026-12-16",
-  "fetched_at": "2026-12-16T04:46:27+08:00",
+  "date": "2026-12-17",
+  "fetched_at": "2026-12-17T04:46:23+08:00",
   "limit_per_site": 6,
   "sources": {
     "producthunt": [
       {
         "source": "producthunt",
-        "title": "tiun Revenue Agent",
-        "url": "https://www.producthunt.com/products/tiun-2",
-        "desc": "Ask your AI what's driving your business. Zero setup.",
-        "published": "2026-11-24"
+        "title": "Final Call",
+        "url": "https://www.producthunt.com/products/final-call",
+        "desc": "Fullscreen meeting alarm and notch teleprompter for Mac",
+        "published": "2026-11-21"
       },
       {
         "source": "producthunt",
-        "title": "Duplo",
-        "url": "https://www.producthunt.com/products/duplo-2",
-        "desc": "The financial operating system for African businesses",
-        "published": "2026-12-09"
-      },
-      {
-        "source": "producthunt",
-        "title": "Yoob",
-        "url": "https://www.producthunt.com/products/yoob",
-        "desc": "Siri reimagined: a live avatar that runs your Mac by voice",
+        "title": "Sunflower",
+        "url": "https://www.producthunt.com/products/sunflower-3",
+        "desc": "A calm inbox that works, for you",
         "published": "2026-12-08"
       },
       {
         "source": "producthunt",
-        "title": "Skydive in ChatGPT",
-        "url": "https://www.producthunt.com/products/openai",
-        "desc": "Speak or type and ChatGPT runs your Mac, 10x faster",
+        "title": "Kea by Heard Labs",
+        "url": "https://www.producthunt.com/products/kea-by-heard-labs",
+        "desc": "Your AI teammate who gets stuff done",
         "published": "2026-12-14"
       },
       {
         "source": "producthunt",
-        "title": "Stoic Browser",
-        "url": "https://www.producthunt.com/products/stoic-browser",
-        "desc": "Browser where each agent gets its own signed-in workspace",
-        "published": "2026-12-14"
+        "title": "RideMyPark",
+        "url": "https://www.producthunt.com/products/ridemypark",
+        "desc": "Find skateparks, street spots and pump tracks near you",
+        "published": "2026-12-10"
       },
       {
         "source": "producthunt",
-        "title": "postmote",
-        "url": "https://www.producthunt.com/products/postmote",
-        "desc": "Give your AI agent its own email inbox",
-        "published": "2026-12-14"
+        "title": "Insta360 Toast",
+        "url": "https://www.producthunt.com/products/insta-360",
+        "desc": "A tiny color E Ink photo frame you can update from anywhere",
+        "published": "2026-12-15"
+      },
+      {
+        "source": "producthunt",
+        "title": "G-MOS",
+        "url": "https://www.producthunt.com/products/g-mos",
+        "desc": "Create self-updating ad creatives from your product feed",
+        "published": "2026-11-19"
       }
     ],
     "hn_show": [
       {
         "source": "hn_show",
+        "title": "Show HN: A relief map you can pour water on",
+        "url": "https://news.ycombinator.com/item?id=50924255",
+        "score": 28,
+        "comments": 7,
+        "published": "2026-12-16",
+        "by": "andyszy",
+        "desc": "Find your hometown and grow a cloud above it. Then watch the rain trickle down the relief map. Built with Mapbox/OSM"
+      },
+      {
+        "source": "hn_show",
+        "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
+        "url": "https://news.ycombinator.com/item?id=50914988",
+        "score": 118,
+        "comments": 28,
+        "published": "2026-12-16",
+        "by": "1sairajbalaji",
+        "desc": "hey everyone, I built this tryin to explore different ways of devices communicating with each other. The webapp uses near ultrasonic waves to carry information between devices, it runs entirely in you"
+      },
+      {
+        "source": "hn_show",
+        "title": "Show HN: Media Search – Offline semantic search for Android (EmbeddingGemma 2)",
+        "url": "https://news.ycombinator.com/item?id=50923482",
+        "score": 5,
+        "comments": 0,
+        "published": "2026-12-16",
+        "by": "sohamw03",
+        "desc": ""
+      },
+      {
+        "source": "hn_show",
+        "title": "Show HN: Mediarr, Manage TV shows, movies and requests",
+        "url": "https://news.ycombinator.com/item?id=50923452",
+        "score": 2,
+        "comments": 0,
+        "published": "2026-12-16",
+        "by": "boscovn",
+        "desc": "Mediarr is an alternative to radarr, sonarr and seerr in a single binary. It uses prowlarr for indexing. Using the traditional arr stack became too cumbersome for me, since I have to manage configs fo"
+      },
+      {
+        "source": "hn_show",
         "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
         "url": "https://news.ycombinator.com/item?id=50905886",
-        "score": 18,
-        "comments": 4,
+        "score": 127,
+        "comments": 60,
         "published": "2026-12-15",
         "by": "windsor",
         "desc": "When I was young and naïve, I was in love with AWS Lambda. Only billed when it's used. Super cheap when billed. Then I got older, lost the rosy glasses, and started asking it for things. No root acces"
       },
       {
         "source": "hn_show",
-        "title": "Show HN: Ocelot – Compiled programming language for modelling programs with FSP",
-        "url": "https://news.ycombinator.com/item?id=50910147",
-        "score": 3,
-        "comments": 0,
-        "published": "2026-12-15",
-        "by": "tiggerlicious",
-        "desc": ""
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: QR Torture Lab – 112 simulated QR code stress tests",
-        "url": "https://news.ycombinator.com/item?id=50867706",
-        "score": 38,
-        "comments": 6,
-        "published": "2026-12-12",
-        "by": "Ingineer008",
-        "desc": "I built a tool for \"stress-testing\" QR codes. You upload a QR code and it runs 112 simulated tests across 7 stress conditions (blur, glare, darkness, perspective distortion, folds, scratches, and obst"
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: Terno – a local email client for Mac, Windows and Linux",
-        "url": "https://news.ycombinator.com/item?id=50910180",
-        "score": 2,
-        "comments": 0,
-        "published": "2026-12-15",
-        "by": "luisiacc",
-        "desc": "I have 15 email accounts 14 Gmail and 1 IMAP, I've been just using whatever, lately apple mail because it was just simple, I usually get around 90 emails each day, and each day I have to go thru them "
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
-        "url": "https://news.ycombinator.com/item?id=50906026",
-        "score": 21,
-        "comments": 3,
-        "published": "2026-12-15",
-        "by": "cleett",
-        "desc": ""
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: CapLeak – Security Check for Lovable, Bolt, and Cursor Apps",
-        "url": "https://news.ycombinator.com/item?id=50909611",
-        "score": 3,
-        "comments": 1,
-        "published": "2026-12-15",
-        "by": "capleak",
+        "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
+        "url": "https://news.ycombinator.com/item?id=50914919",
+        "score": 35,
+        "comments": 12,
+        "published": "2026-12-16",
+        "by": "yazinsai",
         "desc": ""
       }
     ],
