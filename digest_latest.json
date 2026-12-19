@@ -1,111 +1,111 @@
 {
-  "date": "2026-12-17",
-  "fetched_at": "2026-12-17T04:46:23+08:00",
+  "date": "2026-12-20",
+  "fetched_at": "2026-12-20T04:46:15+08:00",
   "limit_per_site": 6,
   "sources": {
     "producthunt": [
       {
         "source": "producthunt",
-        "title": "Final Call",
-        "url": "https://www.producthunt.com/products/final-call",
-        "desc": "Fullscreen meeting alarm and notch teleprompter for Mac",
-        "published": "2026-11-21"
+        "title": "Muse Realtime Voice",
+        "url": "https://www.producthunt.com/products/meta-ai",
+        "desc": "Meta's real-time voice model with 200+ preset voices",
+        "published": "2026-12-17"
       },
       {
         "source": "producthunt",
-        "title": "Sunflower",
-        "url": "https://www.producthunt.com/products/sunflower-3",
-        "desc": "A calm inbox that works, for you",
-        "published": "2026-12-08"
+        "title": "Botato",
+        "url": "https://www.producthunt.com/products/botato-2",
+        "desc": "Bring your AI agent (Instinct, Hermes etc) to the meeting",
+        "published": "2026-11-03"
       },
       {
         "source": "producthunt",
-        "title": "Kea by Heard Labs",
-        "url": "https://www.producthunt.com/products/kea-by-heard-labs",
-        "desc": "Your AI teammate who gets stuff done",
-        "published": "2026-12-14"
+        "title": "HeyGen Identity Vault",
+        "url": "https://www.producthunt.com/products/heygen",
+        "desc": "Protect your likeness from unauthorized AI avatar creation",
+        "published": "2026-12-18"
       },
       {
         "source": "producthunt",
-        "title": "RideMyPark",
-        "url": "https://www.producthunt.com/products/ridemypark",
-        "desc": "Find skateparks, street spots and pump tracks near you",
-        "published": "2026-12-10"
-      },
-      {
-        "source": "producthunt",
-        "title": "Insta360 Toast",
-        "url": "https://www.producthunt.com/products/insta-360",
-        "desc": "A tiny color E Ink photo frame you can update from anywhere",
+        "title": "polystatus.dev",
+        "url": "https://www.producthunt.com/products/polylane",
+        "desc": "A free status page for your site in seconds",
         "published": "2026-12-15"
       },
       {
         "source": "producthunt",
-        "title": "G-MOS",
-        "url": "https://www.producthunt.com/products/g-mos",
-        "desc": "Create self-updating ad creatives from your product feed",
-        "published": "2026-11-19"
+        "title": "Wring 2.0",
+        "url": "https://www.producthunt.com/products/wring",
+        "desc": "Redact secrets before you paste into AI, offline on your Mac",
+        "published": "2026-12-17"
+      },
+      {
+        "source": "producthunt",
+        "title": "Once UI 3.x",
+        "url": "https://www.producthunt.com/products/once-ui-for-figma",
+        "desc": "The design system your AI agent writes, checks and runs",
+        "published": "2026-12-07"
       }
     ],
     "hn_show": [
       {
         "source": "hn_show",
-        "title": "Show HN: A relief map you can pour water on",
-        "url": "https://news.ycombinator.com/item?id=50924255",
-        "score": 28,
-        "comments": 7,
-        "published": "2026-12-16",
-        "by": "andyszy",
-        "desc": "Find your hometown and grow a cloud above it. Then watch the rain trickle down the relief map. Built with Mapbox/OSM"
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
-        "url": "https://news.ycombinator.com/item?id=50914988",
-        "score": 118,
-        "comments": 28,
-        "published": "2026-12-16",
-        "by": "1sairajbalaji",
-        "desc": "hey everyone, I built this tryin to explore different ways of devices communicating with each other. The webapp uses near ultrasonic waves to carry information between devices, it runs entirely in you"
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: Media Search – Offline semantic search for Android (EmbeddingGemma 2)",
-        "url": "https://news.ycombinator.com/item?id=50923482",
-        "score": 5,
-        "comments": 0,
-        "published": "2026-12-16",
-        "by": "sohamw03",
+        "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+        "url": "https://news.ycombinator.com/item?id=50956530",
+        "score": 405,
+        "comments": 116,
+        "published": "2026-12-18",
+        "by": "V3sr",
         "desc": ""
       },
       {
         "source": "hn_show",
-        "title": "Show HN: Mediarr, Manage TV shows, movies and requests",
-        "url": "https://news.ycombinator.com/item?id=50923452",
-        "score": 2,
+        "title": "Show HN: Jazz Report – Live jazz listings across 100 NYC venues",
+        "url": "https://news.ycombinator.com/item?id=50969201",
+        "score": 3,
+        "comments": 1,
+        "published": "2026-12-19",
+        "by": "wilsonhobbs",
+        "desc": ""
+      },
+      {
+        "source": "hn_show",
+        "title": "Show HN: Generate clip-art word posters from 2005",
+        "url": "https://news.ycombinator.com/item?id=50968596",
+        "score": 3,
         "comments": 0,
-        "published": "2026-12-16",
-        "by": "boscovn",
-        "desc": "Mediarr is an alternative to radarr, sonarr and seerr in a single binary. It uses prowlarr for indexing. Using the traditional arr stack became too cumbersome for me, since I have to manage configs fo"
+        "published": "2026-12-19",
+        "by": "Jean-Philipe",
+        "desc": "Sick of seeing LLM-generated posters everywhere, I took matters in my own hand and built a website that generates posters using an LLM. However, the posters look like they were made 20 years ago. The "
       },
       {
         "source": "hn_show",
-        "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
-        "url": "https://news.ycombinator.com/item?id=50905886",
-        "score": 127,
-        "comments": 60,
-        "published": "2026-12-15",
-        "by": "windsor",
-        "desc": "When I was young and naïve, I was in love with AWS Lambda. Only billed when it's used. Super cheap when billed. Then I got older, lost the rosy glasses, and started asking it for things. No root acces"
+        "title": "Show HN: A live map of what your agents are doing",
+        "url": "https://news.ycombinator.com/item?id=50964416",
+        "score": 19,
+        "comments": 6,
+        "published": "2026-12-19",
+        "by": "bazzouka",
+        "desc": ""
       },
       {
         "source": "hn_show",
-        "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
-        "url": "https://news.ycombinator.com/item?id=50914919",
-        "score": 35,
-        "comments": 12,
-        "published": "2026-12-16",
-        "by": "yazinsai",
+        "title": "Show HN: Pkgpls–coding agents fix missing Linux packages without guessing names",
+        "url": "https://news.ycombinator.com/item?id=50967659",
+        "score": 3,
+        "comments": 0,
+        "published": "2026-12-19",
+        "by": "lucasgonzalesde",
+        "desc": ""
+      },
+      {
+        "source": "hn_show",
+        "title": "Show HN: Bigboard.games – Turn phones into one game board",
+        "url": "https://news.ycombinator.com/item?id=50968089",
+        "score": 11,
+        "comments": 1,
+        "published": "2026-12-19",
+        "by": "andrewstetsenko",
         "desc": ""
       }
     ],
