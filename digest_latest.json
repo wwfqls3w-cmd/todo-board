@@ -1,112 +1,112 @@
 {
-  "date": "2026-12-20",
-  "fetched_at": "2026-12-20T04:46:15+08:00",
+  "date": "2026-12-21",
+  "fetched_at": "2026-12-21T04:45:56+08:00",
   "limit_per_site": 6,
   "sources": {
     "producthunt": [
       {
         "source": "producthunt",
-        "title": "Muse Realtime Voice",
-        "url": "https://www.producthunt.com/products/meta-ai",
-        "desc": "Meta's real-time voice model with 200+ preset voices",
-        "published": "2026-12-17"
+        "title": "Morgen MCP",
+        "url": "https://www.producthunt.com/products/morgen",
+        "desc": "Plan your day by asking Claude or ChatGPT",
+        "published": "2026-12-10"
       },
       {
         "source": "producthunt",
-        "title": "Botato",
-        "url": "https://www.producthunt.com/products/botato-2",
-        "desc": "Bring your AI agent (Instinct, Hermes etc) to the meeting",
-        "published": "2026-11-03"
-      },
-      {
-        "source": "producthunt",
-        "title": "HeyGen Identity Vault",
-        "url": "https://www.producthunt.com/products/heygen",
-        "desc": "Protect your likeness from unauthorized AI avatar creation",
-        "published": "2026-12-18"
-      },
-      {
-        "source": "producthunt",
-        "title": "polystatus.dev",
-        "url": "https://www.producthunt.com/products/polylane",
-        "desc": "A free status page for your site in seconds",
+        "title": "Awake",
+        "url": "https://www.producthunt.com/products/awake-6",
+        "desc": "Keep your Mac awake when you need it",
         "published": "2026-12-15"
       },
       {
         "source": "producthunt",
-        "title": "Wring 2.0",
-        "url": "https://www.producthunt.com/products/wring",
-        "desc": "Redact secrets before you paste into AI, offline on your Mac",
+        "title": "NotchOne",
+        "url": "https://www.producthunt.com/products/notchone",
+        "desc": "Your Mac's notch, for coding agents and everyday tools",
+        "published": "2026-12-15"
+      },
+      {
+        "source": "producthunt",
+        "title": "Rocky",
+        "url": "https://www.producthunt.com/products/rocky-2",
+        "desc": "AI Code Review With Your Own Models & Cloud",
         "published": "2026-12-17"
       },
       {
         "source": "producthunt",
-        "title": "Once UI 3.x",
-        "url": "https://www.producthunt.com/products/once-ui-for-figma",
-        "desc": "The design system your AI agent writes, checks and runs",
-        "published": "2026-12-07"
+        "title": "Hue",
+        "url": "https://www.producthunt.com/products/hue-5",
+        "desc": "Test your AI agent in simulated Gmail, Slack and more",
+        "published": "2026-12-17"
+      },
+      {
+        "source": "producthunt",
+        "title": "Rebound Mixtape",
+        "url": "https://www.producthunt.com/products/rebound-mixtape",
+        "desc": "Make a mixtape for someone, or for the whole world",
+        "published": "2026-12-01"
       }
     ],
     "hn_show": [
       {
         "source": "hn_show",
-        "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-        "url": "https://news.ycombinator.com/item?id=50956530",
-        "score": 405,
-        "comments": 116,
+        "title": "Show HN: A web browser for going down rabbit holes",
+        "url": "https://news.ycombinator.com/item?id=50975131",
+        "score": 366,
+        "comments": 164,
+        "published": "2026-12-20",
+        "by": "johndamaia",
+        "desc": "Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of w"
+      },
+      {
+        "source": "hn_show",
+        "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+        "url": "https://news.ycombinator.com/item?id=50939404",
+        "score": 172,
+        "comments": 54,
+        "published": "2026-12-17",
+        "by": "asadm",
+        "desc": ""
+      },
+      {
+        "source": "hn_show",
+        "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
+        "url": "https://news.ycombinator.com/item?id=50977377",
+        "score": 115,
+        "comments": 10,
+        "published": "2026-12-20",
+        "by": "JiachengMiao25",
+        "desc": ""
+      },
+      {
+        "source": "hn_show",
+        "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
+        "url": "https://news.ycombinator.com/item?id=50950997",
+        "score": 154,
+        "comments": 38,
         "published": "2026-12-18",
-        "by": "V3sr",
+        "by": "jordanf",
         "desc": ""
       },
       {
         "source": "hn_show",
-        "title": "Show HN: Jazz Report – Live jazz listings across 100 NYC venues",
-        "url": "https://news.ycombinator.com/item?id=50969201",
-        "score": 3,
-        "comments": 1,
-        "published": "2026-12-19",
-        "by": "wilsonhobbs",
-        "desc": ""
+        "title": "Show HN: Aleph – A free, open-source outliner",
+        "url": "https://news.ycombinator.com/item?id=50980567",
+        "score": 4,
+        "comments": 0,
+        "published": "2026-12-20",
+        "by": "macedotavares",
+        "desc": "Hi everyone. I've been working on this for roughly 9 months now. Aleph is streamlined like Workflowy, local-first and text-based like Obsidian, and has a very special tagging system like Tana. I've be"
       },
       {
         "source": "hn_show",
-        "title": "Show HN: Generate clip-art word posters from 2005",
-        "url": "https://news.ycombinator.com/item?id=50968596",
+        "title": "Show HN: a plain text presentation/design/animation/simulation app",
+        "url": "https://news.ycombinator.com/item?id=50980501",
         "score": 3,
         "comments": 0,
-        "published": "2026-12-19",
-        "by": "Jean-Philipe",
-        "desc": "Sick of seeing LLM-generated posters everywhere, I took matters in my own hand and built a website that generates posters using an LLM. However, the posters look like they were made 20 years ago. The "
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: A live map of what your agents are doing",
-        "url": "https://news.ycombinator.com/item?id=50964416",
-        "score": 19,
-        "comments": 6,
-        "published": "2026-12-19",
-        "by": "bazzouka",
-        "desc": ""
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: Pkgpls–coding agents fix missing Linux packages without guessing names",
-        "url": "https://news.ycombinator.com/item?id=50967659",
-        "score": 3,
-        "comments": 0,
-        "published": "2026-12-19",
-        "by": "lucasgonzalesde",
-        "desc": ""
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: Bigboard.games – Turn phones into one game board",
-        "url": "https://news.ycombinator.com/item?id=50968089",
-        "score": 11,
-        "comments": 1,
-        "published": "2026-12-19",
-        "by": "andrewstetsenko",
-        "desc": ""
+        "published": "2026-12-20",
+        "by": "jemoka",
+        "desc": "Hey HN! I irresponsibly spent much of NeurIPS and after making Elucidate, a presentation app, after being done with Apple Keynote. Instead of making sequential \"slides\", you make Figma style frames th"
       }
     ],
     "seobox": {
