@@ -1,112 +1,112 @@
 {
-  "date": "2026-12-21",
-  "fetched_at": "2026-12-21T04:45:56+08:00",
+  "date": "2026-12-22",
+  "fetched_at": "2026-12-22T04:46:31+08:00",
   "limit_per_site": 6,
   "sources": {
     "producthunt": [
       {
         "source": "producthunt",
-        "title": "Morgen MCP",
-        "url": "https://www.producthunt.com/products/morgen",
-        "desc": "Plan your day by asking Claude or ChatGPT",
-        "published": "2026-12-10"
+        "title": "A1152 Mouse Performance",
+        "url": "https://www.producthunt.com/products/a1152-mouse-performance",
+        "desc": "Bring your 20-year-old wired Apple Mouse up to speed",
+        "published": "2026-12-20"
       },
       {
         "source": "producthunt",
-        "title": "Awake",
-        "url": "https://www.producthunt.com/products/awake-6",
-        "desc": "Keep your Mac awake when you need it",
-        "published": "2026-12-15"
+        "title": "Foremerge",
+        "url": "https://www.producthunt.com/products/foremerge",
+        "desc": "Like Git before your agents write code - prevent conflicts",
+        "published": "2026-10-19"
       },
       {
         "source": "producthunt",
-        "title": "NotchOne",
-        "url": "https://www.producthunt.com/products/notchone",
-        "desc": "Your Mac's notch, for coding agents and everyday tools",
-        "published": "2026-12-15"
+        "title": "Lake Browser",
+        "url": "https://www.producthunt.com/products/lake-browser",
+        "desc": "Private iPhone browser where your data + AI stays on device",
+        "published": "2026-12-16"
       },
       {
         "source": "producthunt",
-        "title": "Rocky",
-        "url": "https://www.producthunt.com/products/rocky-2",
-        "desc": "AI Code Review With Your Own Models & Cloud",
-        "published": "2026-12-17"
+        "title": "Take Take Take",
+        "url": "https://www.producthunt.com/products/take-take-take",
+        "desc": "Play chess, improve your game, and share your journey",
+        "published": "2026-12-07"
       },
       {
         "source": "producthunt",
-        "title": "Hue",
-        "url": "https://www.producthunt.com/products/hue-5",
-        "desc": "Test your AI agent in simulated Gmail, Slack and more",
-        "published": "2026-12-17"
+        "title": "Year of Travel",
+        "url": "https://www.producthunt.com/products/year-of-travel",
+        "desc": "Your year of travel, drawn on a globe",
+        "published": "2026-12-19"
       },
       {
         "source": "producthunt",
-        "title": "Rebound Mixtape",
-        "url": "https://www.producthunt.com/products/rebound-mixtape",
-        "desc": "Make a mixtape for someone, or for the whole world",
-        "published": "2026-12-01"
+        "title": "AgentWeb",
+        "url": "https://www.producthunt.com/products/agentweb-3",
+        "desc": "The action layer for agents across the signed-in web",
+        "published": "2026-12-19"
       }
     ],
     "hn_show": [
       {
         "source": "hn_show",
-        "title": "Show HN: A web browser for going down rabbit holes",
-        "url": "https://news.ycombinator.com/item?id=50975131",
-        "score": 366,
-        "comments": 164,
-        "published": "2026-12-20",
-        "by": "johndamaia",
-        "desc": "Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of w"
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
-        "url": "https://news.ycombinator.com/item?id=50939404",
-        "score": 172,
-        "comments": 54,
-        "published": "2026-12-17",
-        "by": "asadm",
-        "desc": ""
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
-        "url": "https://news.ycombinator.com/item?id=50977377",
-        "score": 115,
-        "comments": 10,
-        "published": "2026-12-20",
-        "by": "JiachengMiao25",
-        "desc": ""
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
-        "url": "https://news.ycombinator.com/item?id=50950997",
-        "score": 154,
-        "comments": 38,
+        "title": "Show HN: Assert – A new way to review software",
+        "url": "https://news.ycombinator.com/item?id=50957838",
+        "score": 50,
+        "comments": 31,
         "published": "2026-12-18",
-        "by": "jordanf",
+        "by": "devinplumb",
+        "desc": "Hi HN! I’m Devin, one of the co-founders here at Assert. We think a few things should change about how we build software as coding agents become more capable. So we built a dedicated environment for d"
+      },
+      {
+        "source": "hn_show",
+        "title": "Show HN: Rumio Assets, the physics layer for SIM-ready objects",
+        "url": "https://news.ycombinator.com/item?id=50957728",
+        "score": 9,
+        "comments": 3,
+        "published": "2026-12-18",
+        "by": "leoliuuu",
+        "desc": "Meet your AI physicist. Rumio Assets brings everyday objects to life for simulation. Start with a description, photo, or 3D model, and Rumio helps bring your object to life with interactive physics fo"
+      },
+      {
+        "source": "hn_show",
+        "title": "Show HN: Detect suspicious use of valid credentials from proxy logs",
+        "url": "https://news.ycombinator.com/item?id=50995229",
+        "score": 2,
+        "comments": 1,
+        "published": "2026-12-21",
+        "by": "mowalker10",
         "desc": ""
       },
       {
         "source": "hn_show",
-        "title": "Show HN: Aleph – A free, open-source outliner",
-        "url": "https://news.ycombinator.com/item?id=50980567",
-        "score": 4,
-        "comments": 0,
-        "published": "2026-12-20",
-        "by": "macedotavares",
-        "desc": "Hi everyone. I've been working on this for roughly 9 months now. Aleph is streamlined like Workflowy, local-first and text-based like Obsidian, and has a very special tagging system like Tana. I've be"
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: a plain text presentation/design/animation/simulation app",
-        "url": "https://news.ycombinator.com/item?id=50980501",
+        "title": "Show HN: I trained a tiny 99 KB model to extract articles from messy HTML",
+        "url": "https://news.ycombinator.com/item?id=50994974",
         "score": 3,
         "comments": 0,
-        "published": "2026-12-20",
-        "by": "jemoka",
-        "desc": "Hey HN! I irresponsibly spent much of NeurIPS and after making Elucidate, a presentation app, after being done with Apple Keynote. Instead of making sequential \"slides\", you make Figma style frames th"
+        "published": "2026-12-21",
+        "by": "tk90",
+        "desc": "I trained a tiny 99 KB model to extract articles from messy HTML. - 99 KB compressed (70 KB runtime, 29 KB weights) - Runs entirely in JavaScript + CPU, ~4.7 ms latency - Extracts title, author, date "
+      },
+      {
+        "source": "hn_show",
+        "title": "Show HN: ForkScript – Algebraic effects and branching in a JavaScript VM",
+        "url": "https://news.ycombinator.com/item?id=50956987",
+        "score": 28,
+        "comments": 7,
+        "published": "2026-12-18",
+        "by": "sbking",
+        "desc": ""
+      },
+      {
+        "source": "hn_show",
+        "title": "Show HN: A Herdr-inspired browser where everything is a customisable mod",
+        "url": "https://news.ycombinator.com/item?id=50994158",
+        "score": 4,
+        "comments": 0,
+        "published": "2026-12-21",
+        "by": "wheatmap",
+        "desc": "I built Describe to satisfy my constant need to tinker with UI. Using Herdr, I discovered how great it is to be able to edit UIs I use regularly exactly how I want them to work. Herdr does this with G"
       }
     ],
     "seobox": {
