@@ -1,112 +1,112 @@
 {
-  "date": "2026-12-22",
-  "fetched_at": "2026-12-22T04:46:31+08:00",
+  "date": "2026-12-23",
+  "fetched_at": "2026-12-23T04:45:54+08:00",
   "limit_per_site": 6,
   "sources": {
     "producthunt": [
       {
         "source": "producthunt",
-        "title": "A1152 Mouse Performance",
-        "url": "https://www.producthunt.com/products/a1152-mouse-performance",
-        "desc": "Bring your 20-year-old wired Apple Mouse up to speed",
-        "published": "2026-12-20"
+        "title": "Kimi K3.2 Flash",
+        "url": "https://www.producthunt.com/products/kimi-ai-assistant",
+        "desc": "Kimi’s first Flash model for everyday work",
+        "published": "2026-12-21"
       },
       {
         "source": "producthunt",
-        "title": "Foremerge",
-        "url": "https://www.producthunt.com/products/foremerge",
-        "desc": "Like Git before your agents write code - prevent conflicts",
-        "published": "2026-10-19"
+        "title": "Suno Studio 2.1",
+        "url": "https://www.producthunt.com/products/suno",
+        "desc": "More control over video, vocals, and tools.",
+        "published": "2026-12-21"
       },
       {
         "source": "producthunt",
-        "title": "Lake Browser",
-        "url": "https://www.producthunt.com/products/lake-browser",
-        "desc": "Private iPhone browser where your data + AI stays on device",
-        "published": "2026-12-16"
+        "title": "Flowhow",
+        "url": "https://www.producthunt.com/products/flowhow",
+        "desc": "The context layer for how your company works",
+        "published": "2026-12-21"
       },
       {
         "source": "producthunt",
-        "title": "Take Take Take",
-        "url": "https://www.producthunt.com/products/take-take-take",
-        "desc": "Play chess, improve your game, and share your journey",
-        "published": "2026-12-07"
+        "title": "MotionUIKit",
+        "url": "https://www.producthunt.com/products/motionuikit",
+        "desc": "The design engineer’s eye your AI agent never had",
+        "published": "2026-12-17"
       },
       {
         "source": "producthunt",
-        "title": "Year of Travel",
-        "url": "https://www.producthunt.com/products/year-of-travel",
-        "desc": "Your year of travel, drawn on a globe",
-        "published": "2026-12-19"
+        "title": "GPT-Ada",
+        "url": "https://www.producthunt.com/products/openai",
+        "desc": "OpenAI's new frontier model for chips, code and robots",
+        "published": "2026-12-21"
       },
       {
         "source": "producthunt",
-        "title": "AgentWeb",
-        "url": "https://www.producthunt.com/products/agentweb-3",
-        "desc": "The action layer for agents across the signed-in web",
-        "published": "2026-12-19"
+        "title": "Claude Opus 5.6",
+        "url": "https://www.producthunt.com/products/claude",
+        "desc": "Anthropic's new model for coding, design and 3D builds",
+        "published": "2026-12-21"
       }
     ],
     "hn_show": [
       {
         "source": "hn_show",
-        "title": "Show HN: Assert – A new way to review software",
-        "url": "https://news.ycombinator.com/item?id=50957838",
-        "score": 50,
-        "comments": 31,
-        "published": "2026-12-18",
-        "by": "devinplumb",
-        "desc": "Hi HN! I’m Devin, one of the co-founders here at Assert. We think a few things should change about how we build software as coding agents become more capable. So we built a dedicated environment for d"
+        "title": "Show HN: Lone Lisp, a Freestanding Lisp for Linux",
+        "url": "https://news.ycombinator.com/item?id=51011417",
+        "score": 21,
+        "comments": 4,
+        "published": "2026-12-22",
+        "by": "matheusmoreira",
+        "desc": "Now capable of booting as PID 1 and initializing the system! https://github.com/lone-lang/lone/blob/master/documentation/... https://github.com/lone-lang/lone/blob/master/examples/init.... https://git"
       },
       {
         "source": "hn_show",
-        "title": "Show HN: Rumio Assets, the physics layer for SIM-ready objects",
-        "url": "https://news.ycombinator.com/item?id=50957728",
-        "score": 9,
-        "comments": 3,
-        "published": "2026-12-18",
-        "by": "leoliuuu",
-        "desc": "Meet your AI physicist. Rumio Assets brings everyday objects to life for simulation. Start with a description, photo, or 3D model, and Rumio helps bring your object to life with interactive physics fo"
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: Detect suspicious use of valid credentials from proxy logs",
-        "url": "https://news.ycombinator.com/item?id=50995229",
-        "score": 2,
-        "comments": 1,
-        "published": "2026-12-21",
-        "by": "mowalker10",
-        "desc": ""
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: I trained a tiny 99 KB model to extract articles from messy HTML",
-        "url": "https://news.ycombinator.com/item?id=50994974",
-        "score": 3,
-        "comments": 0,
-        "published": "2026-12-21",
-        "by": "tk90",
-        "desc": "I trained a tiny 99 KB model to extract articles from messy HTML. - 99 KB compressed (70 KB runtime, 29 KB weights) - Runs entirely in JavaScript + CPU, ~4.7 ms latency - Extracts title, author, date "
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: ForkScript – Algebraic effects and branching in a JavaScript VM",
-        "url": "https://news.ycombinator.com/item?id=50956987",
-        "score": 28,
+        "title": "Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown",
+        "url": "https://news.ycombinator.com/item?id=51010129",
+        "score": 46,
         "comments": 7,
-        "published": "2026-12-18",
-        "by": "sbking",
+        "published": "2026-12-22",
+        "by": "mr-karan",
         "desc": ""
       },
       {
         "source": "hn_show",
-        "title": "Show HN: A Herdr-inspired browser where everything is a customisable mod",
-        "url": "https://news.ycombinator.com/item?id=50994158",
-        "score": 4,
-        "comments": 0,
-        "published": "2026-12-21",
-        "by": "wheatmap",
-        "desc": "I built Describe to satisfy my constant need to tinker with UI. Using Herdr, I discovered how great it is to be able to edit UIs I use regularly exactly how I want them to work. Herdr does this with G"
+        "title": "Show HN: Walk through Apple's first office",
+        "url": "https://news.ycombinator.com/item?id=51010356",
+        "score": 31,
+        "comments": 5,
+        "published": "2026-12-22",
+        "by": "krm01",
+        "desc": ""
+      },
+      {
+        "source": "hn_show",
+        "title": "Show HN: Native macOS Immich App",
+        "url": "https://news.ycombinator.com/item?id=51008514",
+        "score": 72,
+        "comments": 21,
+        "published": "2026-12-22",
+        "by": "ricobecks",
+        "desc": "I've been hosting an Immich instance for a while now, and the mobile apps are just okay. However, coming from Photos.app on a Mac, I missed having a real, native Mac app. So, I tried to make one. Chec"
+      },
+      {
+        "source": "hn_show",
+        "title": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
+        "url": "https://news.ycombinator.com/item?id=51006898",
+        "score": 59,
+        "comments": 32,
+        "published": "2026-12-22",
+        "by": "prototo3",
+        "desc": "Hi. I made a website that plays background sound for deep focus or just as a background noise. It mixes music generated live in the browser with real voices recorded in Mission Control during Apollo 1"
+      },
+      {
+        "source": "hn_show",
+        "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+        "url": "https://news.ycombinator.com/item?id=51000025",
+        "score": 229,
+        "comments": 52,
+        "published": "2026-12-22",
+        "by": "mesmertech",
+        "desc": ""
       }
     ],
     "seobox": {
