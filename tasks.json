@@ -192,6 +192,24 @@
       "status": "待办",
       "deadline": "",
       "source": "用户 2026-12-06 口述"
+    },
+    {
+      "id": "A046-website-seo-submit",
+      "title": "官网提交搜索引擎收录（百度+谷歌）",
+      "person": "李文昌",
+      "content": "网站已上线（12-21），还没提交百度/谷歌搜索引擎收录。需要：①百度搜索资源平台提交sitemap ②Google Search Console提交",
+      "status": "待办",
+      "deadline": "",
+      "source": "用户 2026-12-22 口述"
+    },
+    {
+      "id": "A047-baozhang-finalize",
+      "title": "做账方案尽快定下来",
+      "person": "李文昌",
+      "content": "报账/做账方案今天尽量定下来。关联A045（跟账六六吴总聊报账自动化可行性）",
+      "status": "待办",
+      "deadline": "2026-12-22",
+      "source": "用户 2026-12-22 口述"
     }
   ],
   "watch": [
