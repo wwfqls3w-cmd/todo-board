@@ -1,112 +1,67 @@
 {
-  "date": "2026-12-23",
-  "fetched_at": "2026-12-23T04:45:54+08:00",
+  "date": "2026-12-24",
+  "fetched_at": "2026-12-24T04:45:29+08:00",
   "limit_per_site": 6,
   "sources": {
     "producthunt": [
       {
         "source": "producthunt",
-        "title": "Kimi K3.2 Flash",
-        "url": "https://www.producthunt.com/products/kimi-ai-assistant",
-        "desc": "Kimi’s first Flash model for everyday work",
-        "published": "2026-12-21"
-      },
-      {
-        "source": "producthunt",
-        "title": "Suno Studio 2.1",
-        "url": "https://www.producthunt.com/products/suno",
-        "desc": "More control over video, vocals, and tools.",
-        "published": "2026-12-21"
-      },
-      {
-        "source": "producthunt",
-        "title": "Flowhow",
-        "url": "https://www.producthunt.com/products/flowhow",
-        "desc": "The context layer for how your company works",
-        "published": "2026-12-21"
-      },
-      {
-        "source": "producthunt",
-        "title": "MotionUIKit",
-        "url": "https://www.producthunt.com/products/motionuikit",
-        "desc": "The design engineer’s eye your AI agent never had",
-        "published": "2026-12-17"
-      },
-      {
-        "source": "producthunt",
-        "title": "GPT-Ada",
-        "url": "https://www.producthunt.com/products/openai",
-        "desc": "OpenAI's new frontier model for chips, code and robots",
-        "published": "2026-12-21"
-      },
-      {
-        "source": "producthunt",
-        "title": "Claude Opus 5.6",
+        "title": "Claude 3D Builds",
         "url": "https://www.producthunt.com/products/claude",
-        "desc": "Anthropic's new model for coding, design and 3D builds",
+        "desc": "Describe an object and get a 3D model you can print",
         "published": "2026-12-21"
+      },
+      {
+        "source": "producthunt",
+        "title": "Ideogram 4.6 Layerize",
+        "url": "https://www.producthunt.com/products/ideogram",
+        "desc": "Turn any flat image into editable layers, text included",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "producthunt",
+        "title": "Playyy",
+        "url": "https://www.producthunt.com/products/playyy",
+        "desc": "Create editable designs, decks & sites on one AI canvas",
+        "published": "2026-12-21"
+      },
+      {
+        "source": "producthunt",
+        "title": "RunEvr Collaborative Boards",
+        "url": "https://www.producthunt.com/products/runevr",
+        "desc": "Interactive Boards for calls, review and collaboration",
+        "published": "2026-12-11"
+      },
+      {
+        "source": "producthunt",
+        "title": "Muse Glimmer 1.5",
+        "url": "https://www.producthunt.com/products/muse-by-meta",
+        "desc": "Open-weight 30B AI for local coding and agents",
+        "published": "2026-12-19"
+      },
+      {
+        "source": "producthunt",
+        "title": "Snugward",
+        "url": "https://www.producthunt.com/products/snugward",
+        "desc": "Find leaked API keys on your Mac and clear out the junk",
+        "published": "2026-12-22"
       }
     ],
     "hn_show": [
       {
         "source": "hn_show",
-        "title": "Show HN: Lone Lisp, a Freestanding Lisp for Linux",
-        "url": "https://news.ycombinator.com/item?id=51011417",
-        "score": 21,
-        "comments": 4,
-        "published": "2026-12-22",
-        "by": "matheusmoreira",
-        "desc": "Now capable of booting as PID 1 and initializing the system! https://github.com/lone-lang/lone/blob/master/documentation/... https://github.com/lone-lang/lone/blob/master/examples/init.... https://git"
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown",
-        "url": "https://news.ycombinator.com/item?id=51010129",
-        "score": 46,
-        "comments": 7,
-        "published": "2026-12-22",
-        "by": "mr-karan",
+        "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+        "url": "https://news.ycombinator.com/item?id=51026332",
+        "score": 182,
+        "comments": 85,
+        "published": "2026-12-23",
+        "by": "hubraumhugo",
         "desc": ""
       },
       {
         "source": "hn_show",
-        "title": "Show HN: Walk through Apple's first office",
-        "url": "https://news.ycombinator.com/item?id=51010356",
-        "score": 31,
-        "comments": 5,
-        "published": "2026-12-22",
-        "by": "krm01",
-        "desc": ""
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: Native macOS Immich App",
-        "url": "https://news.ycombinator.com/item?id=51008514",
-        "score": 72,
-        "comments": 21,
-        "published": "2026-12-22",
-        "by": "ricobecks",
-        "desc": "I've been hosting an Immich instance for a while now, and the mobile apps are just okay. However, coming from Photos.app on a Mac, I missed having a real, native Mac app. So, I tried to make one. Chec"
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
-        "url": "https://news.ycombinator.com/item?id=51006898",
-        "score": 59,
-        "comments": 32,
-        "published": "2026-12-22",
-        "by": "prototo3",
-        "desc": "Hi. I made a website that plays background sound for deep focus or just as a background noise. It mixes music generated live in the browser with real voices recorded in Mission Control during Apollo 1"
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
-        "url": "https://news.ycombinator.com/item?id=51000025",
-        "score": 229,
-        "comments": 52,
-        "published": "2026-12-22",
-        "by": "mesmertech",
-        "desc": ""
+        "item_id": 51022963,
+        "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
       }
     ],
     "seobox": {
