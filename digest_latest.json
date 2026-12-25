@@ -1,112 +1,112 @@
 {
-  "date": "2026-12-25",
-  "fetched_at": "2026-12-25T04:46:21+08:00",
+  "date": "2026-12-26",
+  "fetched_at": "2026-12-26T04:46:40+08:00",
   "limit_per_site": 6,
   "sources": {
     "producthunt": [
       {
         "source": "producthunt",
-        "title": "Fastdive",
-        "url": "https://www.producthunt.com/products/fastdive",
-        "desc": "Talk to your Mac: it sees your screen and does the work",
-        "published": "2026-12-23"
+        "title": "LangChain raven-1",
+        "url": "https://www.producthunt.com/products/langchain",
+        "desc": "Evaluate agent trajectories with answers tied to evidence",
+        "published": "2026-12-16"
       },
       {
         "source": "producthunt",
-        "title": "n8n Werk",
-        "url": "https://www.producthunt.com/products/n8n-io",
-        "desc": "Run coding agents and bots in one open-source workspace",
-        "published": "2026-12-23"
+        "title": "Comilla",
+        "url": "https://www.producthunt.com/products/comilla",
+        "desc": "Type on your Mac by moving your lips, no microphone",
+        "published": "2026-12-24"
       },
       {
         "source": "producthunt",
-        "title": "Skylight",
-        "url": "https://www.producthunt.com/products/skylight-5",
-        "desc": "The best open source dynamic island for Windows, Mac & Linux",
-        "published": "2026-12-23"
+        "title": "Vercel Drives",
+        "url": "https://www.producthunt.com/products/vercel",
+        "desc": "Persistent file storage for AI agents without a sandbox",
+        "published": "2026-12-24"
       },
       {
         "source": "producthunt",
-        "title": "21st",
-        "url": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers",
-        "desc": "Teach your coding agent your design taste",
-        "published": "2026-12-23"
+        "title": "Key Weave",
+        "url": "https://www.producthunt.com/products/key-weave",
+        "desc": "Offline two-hand piano accompaniment plugin (VST3/AU)",
+        "published": "2026-12-17"
       },
       {
         "source": "producthunt",
-        "title": "Roblox Build",
-        "url": "https://www.producthunt.com/products/roblox",
-        "desc": "Describe a game and Roblox builds it, right on your phone",
-        "published": "2026-12-23"
+        "title": "Bun 1.5",
+        "url": "https://www.producthunt.com/products/bun-4",
+        "desc": "Compile TypeScript and JavaScript to native executables",
+        "published": "2026-12-24"
       },
       {
         "source": "producthunt",
-        "title": "ChatGPT Dot for Meetings",
-        "url": "https://www.producthunt.com/products/openai",
-        "desc": "An AI meeting assistant that acts on your next steps",
-        "published": "2026-12-22"
+        "title": "Neutrino-2",
+        "url": "https://www.producthunt.com/products/neutrino-2",
+        "desc": "Frontier 26B reasoning in 4.8GB",
+        "published": "2026-12-24"
       }
     ],
     "hn_show": [
       {
         "source": "hn_show",
-        "title": "Show HN: Say Sans – see how English sounds",
-        "url": "https://news.ycombinator.com/item?id=51028540",
-        "score": 81,
-        "comments": 48,
-        "published": "2026-12-23",
-        "by": "adammiribyan",
-        "desc": ""
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
-        "url": "https://news.ycombinator.com/item?id=51035998",
-        "score": 165,
-        "comments": 75,
-        "published": "2026-12-24",
-        "by": "mektrik",
-        "desc": ""
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
-        "url": "https://news.ycombinator.com/item?id=51034656",
-        "score": 24,
-        "comments": 12,
-        "published": "2026-12-24",
-        "by": "eric_khun",
-        "desc": "Hey HN! I've been working for the past 2 months on Wikimile. It takes Wikipedia articles that have coordinates and turns them into secret cards on a map. To get a card you have to actually walk to the"
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: BUSE – Block Devices in Userspace",
-        "url": "https://news.ycombinator.com/item?id=51037202",
-        "score": 65,
-        "comments": 34,
-        "published": "2026-12-24",
-        "by": "vkaku",
-        "desc": ""
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: Rarewords – How rare is your voacbulary?",
-        "url": "https://news.ycombinator.com/item?id=51020168",
-        "score": 63,
-        "comments": 57,
-        "published": "2026-12-23",
-        "by": "pompomsheep",
-        "desc": ""
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: Elaris – A UX focused browser powered by Ladybird",
-        "url": "https://news.ycombinator.com/item?id=51029005",
-        "score": 16,
+        "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+        "url": "https://news.ycombinator.com/item?id=51051890",
+        "score": 27,
         "comments": 2,
-        "published": "2026-12-23",
-        "by": "theoslater",
-        "desc": "Elaris is a new browser, built by Oblique Co, aiming to bring the joys of \"Arc\" and other browsers into one. Its currently just released their first version after a month of alpha testing. It is still"
+        "published": "2026-12-25",
+        "by": "johnnysilicio",
+        "desc": ""
+      },
+      {
+        "source": "hn_show",
+        "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
+        "url": "https://news.ycombinator.com/item?id=51051252",
+        "score": 42,
+        "comments": 7,
+        "published": "2026-12-25",
+        "by": "watersb1323",
+        "desc": "I'm a software engineer and (naturally) a huge LEGO fan. I've 3 Technic sets from years ago that I wanted to try and revive. With the release of Opus 5.6, I thought it's a perfect challenge to get it "
+      },
+      {
+        "source": "hn_show",
+        "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+        "url": "https://news.ycombinator.com/item?id=51051388",
+        "score": 35,
+        "comments": 7,
+        "published": "2026-12-25",
+        "by": "mighil",
+        "desc": ""
+      },
+      {
+        "source": "hn_show",
+        "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+        "url": "https://news.ycombinator.com/item?id=51049676",
+        "score": 38,
+        "comments": 12,
+        "published": "2026-12-25",
+        "by": "cl3m",
+        "desc": "Small PoC of SwiftUI-like framework running on iOS and Android using Fabric, React Native's renderer, with Hot reload. Inspired from Blood Native, built by Claude Code. Not sure if it is worth it to p"
+      },
+      {
+        "source": "hn_show",
+        "title": "Show HN: \"Full Weights\" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel",
+        "url": "https://news.ycombinator.com/item?id=51050915",
+        "score": 15,
+        "comments": 2,
+        "published": "2026-12-25",
+        "by": "namjh",
+        "desc": ""
+      },
+      {
+        "source": "hn_show",
+        "title": "Show HN: An interactive world map of how people rate their lives in 2026",
+        "url": "https://news.ycombinator.com/item?id=51052888",
+        "score": 3,
+        "comments": 0,
+        "published": "2026-12-25",
+        "by": "Limehit",
+        "desc": ""
       }
     ],
     "seobox": {
