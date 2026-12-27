@@ -1,112 +1,112 @@
 {
-  "date": "2026-12-27",
-  "fetched_at": "2026-12-27T04:45:38+08:00",
+  "date": "2026-12-28",
+  "fetched_at": "2026-12-28T04:45:41+08:00",
   "limit_per_site": 6,
   "sources": {
     "producthunt": [
       {
         "source": "producthunt",
-        "title": "SolidCraft",
-        "url": "https://www.producthunt.com/products/solidcraft",
-        "desc": "Open-source 3D CAD for you and your coding agent",
-        "published": "2026-12-24"
+        "title": "Learning Loop Lab",
+        "url": "https://www.producthunt.com/products/learning-loop-lab",
+        "desc": "AI with moving diagrams",
+        "published": "2026-12-26"
       },
       {
         "source": "producthunt",
-        "title": "Loglane",
-        "url": "https://www.producthunt.com/products/polylane",
-        "desc": "Free Open Source observability for you and your agents",
-        "published": "2026-12-23"
+        "title": "Blood Browser",
+        "url": "https://www.producthunt.com/products/blood-browser",
+        "desc": "A 26 MB headless browser written from scratch in Blood",
+        "published": "2026-12-26"
       },
       {
         "source": "producthunt",
-        "title": "Google Stitch Skills",
-        "url": "https://www.producthunt.com/products/stitch-by-google",
-        "desc": "Give AI coding agents the power of Google Stitch",
-        "published": "2026-12-25"
+        "title": "T3 Code v0.1.18",
+        "url": "https://www.producthunt.com/products/t3-code",
+        "desc": "Run all your coding agents from one open source app",
+        "published": "2026-12-26"
       },
       {
         "source": "producthunt",
-        "title": "ThinkRail",
-        "url": "https://www.producthunt.com/products/thinkrail",
-        "desc": "the agentic IDE that gets better every time you use it",
-        "published": "2026-10-26"
-      },
-      {
-        "source": "producthunt",
-        "title": "Figma for ChatGPT",
-        "url": "https://www.producthunt.com/products/figma",
-        "desc": "Design, spec and hand off to code without leaving ChatGPT",
+        "title": "Canva Dream Lab",
+        "url": "https://www.producthunt.com/products/canva",
+        "desc": "Canva's rebuilt AI studio for image, video and audio",
         "published": "2026-12-15"
       },
       {
         "source": "producthunt",
-        "title": "Second Brain for AI 4.2",
-        "url": "https://www.producthunt.com/products/second-brain-cloudflare",
-        "desc": "One open-source memory for Claude, ChatGPT and Cursor",
-        "published": "2026-12-22"
+        "title": "ElevenLabs Voice Design v4",
+        "url": "https://www.producthunt.com/products/elevenlabs",
+        "desc": "Create realistic AI voices from a simple text description",
+        "published": "2026-12-26"
+      },
+      {
+        "source": "producthunt",
+        "title": "whatthefuck.in",
+        "url": "https://www.producthunt.com/products/whatthefuck-in",
+        "desc": "Everyday things, cut in half. A new chart every day.",
+        "published": "2026-12-26"
       }
     ],
     "hn_show": [
       {
         "source": "hn_show",
-        "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
-        "url": "https://news.ycombinator.com/item?id=51059526",
-        "score": 200,
-        "comments": 60,
-        "published": "2026-12-26",
-        "by": "tuct",
-        "desc": "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution?"
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: Monitoring My Happiness",
-        "url": "https://news.ycombinator.com/item?id=51065996",
-        "score": 2,
-        "comments": 0,
-        "published": "2026-12-26",
-        "by": "vha3",
-        "desc": "I hope you all have very happy new years!"
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: NYC Overworld – a 1:1 free-roam Manhattan in the browser",
-        "url": "https://news.ycombinator.com/item?id=51065080",
+        "title": "Show HN: A font that styles Markdown as you type",
+        "url": "https://news.ycombinator.com/item?id=51077485",
         "score": 3,
         "comments": 0,
-        "published": "2026-12-26",
-        "by": "volkopat2",
-        "desc": "When I first came across this project I was wondering what would a game be like in this? https://news.ycombinator.com/item?id=46721802 Purely vibecoded with a combined effort of Opus 5.6, Astra 6.3 an"
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: Last Page",
-        "url": "https://news.ycombinator.com/item?id=51061284",
-        "score": 24,
-        "comments": 17,
-        "published": "2026-12-26",
-        "by": "Obi-",
-        "desc": "a stickman game set inside a school notebook"
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
-        "url": "https://news.ycombinator.com/item?id=51051890",
-        "score": 89,
-        "comments": 13,
-        "published": "2026-12-25",
-        "by": "johnnysilicio",
+        "published": "2026-12-27",
+        "by": "krzyzanowskim",
         "desc": ""
       },
       {
         "source": "hn_show",
-        "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
-        "url": "https://news.ycombinator.com/item?id=51051252",
-        "score": 86,
-        "comments": 23,
-        "published": "2026-12-25",
-        "by": "watersb1323",
-        "desc": "I'm a software engineer and (naturally) a huge LEGO fan. I've 3 Technic sets from years ago that I wanted to try and revive. With the release of Opus 5.6, I thought it's a perfect challenge to get it "
+        "title": "Show HN: Rubiks cube on my portfolio site, synced between everyone with WebRTC",
+        "url": "https://news.ycombinator.com/item?id=51076409",
+        "score": 2,
+        "comments": 0,
+        "published": "2026-12-27",
+        "by": "acorn221",
+        "desc": "This cube is synced across all clients and the state persists, so if you scramble it, it stays scrambled."
+      },
+      {
+        "source": "hn_show",
+        "title": "Show HN: Look up automaker warranty extensions buried in NHTSA filings",
+        "url": "https://news.ycombinator.com/item?id=51075992",
+        "score": 3,
+        "comments": 0,
+        "published": "2026-12-27",
+        "by": "meandave",
+        "desc": ""
+      },
+      {
+        "source": "hn_show",
+        "title": "Show HN: Hourglass – Step into 60 living historical eras",
+        "url": "https://news.ycombinator.com/item?id=51074360",
+        "score": 3,
+        "comments": 2,
+        "published": "2026-12-27",
+        "by": "jfletcher64",
+        "desc": ""
+      },
+      {
+        "source": "hn_show",
+        "title": "Show HN: An open 3D model of London you can walk, drive and fly around",
+        "url": "https://news.ycombinator.com/item?id=51073855",
+        "score": 5,
+        "comments": 0,
+        "published": "2026-12-27",
+        "by": "maxharrison",
+        "desc": "I'm trying to utilise AI coding agent's recent advancements in 3D modelling to create an accurate and recognisable model of London to drive around in. Thought it would be fun to crowdsource some of th"
+      },
+      {
+        "source": "hn_show",
+        "title": "Show HN: A fun chess game I made for my kid",
+        "url": "https://news.ycombinator.com/item?id=51073713",
+        "score": 4,
+        "comments": 2,
+        "published": "2026-12-27",
+        "by": "coziestSoup",
+        "desc": "I was inspired by the sprite stacking demos going around on twitter and wanted to make something fun with it. Ended up making street chess, with fun animals. It was a lot of fun to make with Astra 6.3"
       }
     ],
     "seobox": {
