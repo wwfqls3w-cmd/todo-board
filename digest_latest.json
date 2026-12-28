@@ -1,112 +1,112 @@
 {
-  "date": "2026-12-28",
-  "fetched_at": "2026-12-28T04:45:41+08:00",
+  "date": "2026-12-29",
+  "fetched_at": "2026-12-29T04:45:46+08:00",
   "limit_per_site": 6,
   "sources": {
     "producthunt": [
       {
         "source": "producthunt",
-        "title": "Learning Loop Lab",
-        "url": "https://www.producthunt.com/products/learning-loop-lab",
-        "desc": "AI with moving diagrams",
-        "published": "2026-12-26"
+        "title": "Grind",
+        "url": "https://www.producthunt.com/products/grind-4",
+        "desc": "A macOS app for managing your beats and loops",
+        "published": "2026-12-27"
       },
       {
         "source": "producthunt",
-        "title": "Blood Browser",
-        "url": "https://www.producthunt.com/products/blood-browser",
-        "desc": "A 26 MB headless browser written from scratch in Blood",
-        "published": "2026-12-26"
+        "title": "Willow Notetaker for iOS",
+        "url": "https://www.producthunt.com/products/willow-voice",
+        "desc": "Meeting notes you can take with you",
+        "published": "2026-12-27"
       },
       {
         "source": "producthunt",
-        "title": "T3 Code v0.1.18",
-        "url": "https://www.producthunt.com/products/t3-code",
-        "desc": "Run all your coding agents from one open source app",
-        "published": "2026-12-26"
+        "title": "Lanes by Polylane",
+        "url": "https://www.producthunt.com/products/polylane",
+        "desc": "Autonomous agents that continually improve your software",
+        "published": "2026-12-21"
       },
       {
         "source": "producthunt",
-        "title": "Canva Dream Lab",
-        "url": "https://www.producthunt.com/products/canva",
-        "desc": "Canva's rebuilt AI studio for image, video and audio",
-        "published": "2026-12-15"
+        "title": "Claude Cross-Project Messaging",
+        "url": "https://www.producthunt.com/products/claude",
+        "desc": "Let your Claude projects talk to each other",
+        "published": "2026-12-27"
       },
       {
         "source": "producthunt",
-        "title": "ElevenLabs Voice Design v4",
-        "url": "https://www.producthunt.com/products/elevenlabs",
-        "desc": "Create realistic AI voices from a simple text description",
-        "published": "2026-12-26"
+        "title": "World Model for Agentic Commerce",
+        "url": "https://www.producthunt.com/products/gordon-world-model",
+        "desc": "Stress-test your store checkout with AI agents before launch",
+        "published": "2026-12-17"
       },
       {
         "source": "producthunt",
-        "title": "whatthefuck.in",
-        "url": "https://www.producthunt.com/products/whatthefuck-in",
-        "desc": "Everyday things, cut in half. A new chart every day.",
-        "published": "2026-12-26"
+        "title": "AI Engineering from Scratch",
+        "url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
+        "desc": "From neural nets to production AI in 542 free lessons",
+        "published": "2026-12-18"
       }
     ],
     "hn_show": [
       {
         "source": "hn_show",
-        "title": "Show HN: A font that styles Markdown as you type",
-        "url": "https://news.ycombinator.com/item?id=51077485",
-        "score": 3,
-        "comments": 0,
-        "published": "2026-12-27",
-        "by": "krzyzanowskim",
+        "title": "Show HN: Outfit – Portable Ruby for Computers and Smartphones",
+        "url": "https://news.ycombinator.com/item?id=51055323",
+        "score": 40,
+        "comments": 6,
+        "published": "2026-12-25",
+        "by": "Kerrick",
         "desc": ""
       },
       {
         "source": "hn_show",
-        "title": "Show HN: Rubiks cube on my portfolio site, synced between everyone with WebRTC",
-        "url": "https://news.ycombinator.com/item?id=51076409",
+        "title": "Show HN: Weight-space pruning - LLM agents prune models by editing weights",
+        "url": "https://news.ycombinator.com/item?id=51093726",
         "score": 2,
         "comments": 0,
-        "published": "2026-12-27",
-        "by": "acorn221",
-        "desc": "This cube is synced across all clients and the state persists, so if you scramble it, it stays scrambled."
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: Look up automaker warranty extensions buried in NHTSA filings",
-        "url": "https://news.ycombinator.com/item?id=51075992",
-        "score": 3,
-        "comments": 0,
-        "published": "2026-12-27",
-        "by": "meandave",
+        "published": "2026-12-28",
+        "by": "shreyasfadnavis",
         "desc": ""
       },
       {
         "source": "hn_show",
-        "title": "Show HN: Hourglass – Step into 60 living historical eras",
-        "url": "https://news.ycombinator.com/item?id=51074360",
-        "score": 3,
-        "comments": 2,
-        "published": "2026-12-27",
-        "by": "jfletcher64",
-        "desc": ""
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: An open 3D model of London you can walk, drive and fly around",
-        "url": "https://news.ycombinator.com/item?id=51073855",
-        "score": 5,
-        "comments": 0,
-        "published": "2026-12-27",
-        "by": "maxharrison",
-        "desc": "I'm trying to utilise AI coding agent's recent advancements in 3D modelling to create an accurate and recognisable model of London to drive around in. Thought it would be fun to crowdsource some of th"
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: A fun chess game I made for my kid",
-        "url": "https://news.ycombinator.com/item?id=51073713",
+        "title": "Show HN: Subcode – an electronic music studio where code and grid are the same",
+        "url": "https://news.ycombinator.com/item?id=51093199",
         "score": 4,
-        "comments": 2,
-        "published": "2026-12-27",
-        "by": "coziestSoup",
-        "desc": "I was inspired by the sprite stacking demos going around on twitter and wanted to make something fun with it. Ended up making street chess, with fun animals. It was a lot of fun to make with Astra 6.3"
+        "comments": 1,
+        "published": "2026-12-28",
+        "by": "speedpower",
+        "desc": ""
+      },
+      {
+        "source": "hn_show",
+        "title": "Show HN: Poldrix – Self-hosted open-source data platform (AGPL-3.0)",
+        "url": "https://news.ycombinator.com/item?id=51085264",
+        "score": 9,
+        "comments": 0,
+        "published": "2026-12-28",
+        "by": "poldrix-org",
+        "desc": ""
+      },
+      {
+        "source": "hn_show",
+        "title": "Show HN: Dines - A formally verified recursive DNS resolver",
+        "url": "https://news.ycombinator.com/item?id=51088681",
+        "score": 4,
+        "comments": 0,
+        "published": "2026-12-28",
+        "by": "letmetweakit",
+        "desc": ""
+      },
+      {
+        "source": "hn_show",
+        "title": "Show HN: Multiplayer ADE for Teams Alignment",
+        "url": "https://news.ycombinator.com/item?id=51081274",
+        "score": 16,
+        "comments": 4,
+        "published": "2026-12-28",
+        "by": "raghav0610",
+        "desc": "I recently built Chord [ https://chord.xerus.ai/ ], its a multiplayer ADE for teams to get first aligned before agent builds. I built this as a hobby project to help my team collaborate in agent sessi"
       }
     ],
     "seobox": {
