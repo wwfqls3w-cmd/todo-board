@@ -1,112 +1,112 @@
 {
-  "date": "2026-12-29",
-  "fetched_at": "2026-12-29T04:45:46+08:00",
+  "date": "2026-12-30",
+  "fetched_at": "2026-12-30T04:46:11+08:00",
   "limit_per_site": 6,
   "sources": {
     "producthunt": [
       {
         "source": "producthunt",
-        "title": "Grind",
-        "url": "https://www.producthunt.com/products/grind-4",
-        "desc": "A macOS app for managing your beats and loops",
-        "published": "2026-12-27"
+        "title": "NVIDIA Open Computer Agent (NOCA)",
+        "url": "https://www.producthunt.com/products/nvidia",
+        "desc": "Open-source AI agent for secure computer automation",
+        "published": "2026-12-28"
       },
       {
         "source": "producthunt",
-        "title": "Willow Notetaker for iOS",
-        "url": "https://www.producthunt.com/products/willow-voice",
-        "desc": "Meeting notes you can take with you",
-        "published": "2026-12-27"
+        "title": "Nuko",
+        "url": "https://www.producthunt.com/products/nuko",
+        "desc": "AI-friendly browser-based motion design tool",
+        "published": "2026-12-28"
       },
       {
         "source": "producthunt",
-        "title": "Lanes by Polylane",
-        "url": "https://www.producthunt.com/products/polylane",
-        "desc": "Autonomous agents that continually improve your software",
-        "published": "2026-12-21"
+        "title": "Perplexity Guardian 1 Decider",
+        "url": "https://www.producthunt.com/products/perplexity-ai",
+        "desc": "A fast security model that scores threats in one pass",
+        "published": "2026-12-16"
       },
       {
         "source": "producthunt",
-        "title": "Claude Cross-Project Messaging",
-        "url": "https://www.producthunt.com/products/claude",
-        "desc": "Let your Claude projects talk to each other",
-        "published": "2026-12-27"
+        "title": "Step Code",
+        "url": "https://www.producthunt.com/products/step-3-5-flash",
+        "desc": "StepFun’s coding agent for long-running tasks",
+        "published": "2026-12-28"
       },
       {
         "source": "producthunt",
-        "title": "World Model for Agentic Commerce",
-        "url": "https://www.producthunt.com/products/gordon-world-model",
-        "desc": "Stress-test your store checkout with AI agents before launch",
+        "title": "Mito Upload Your Existing Labs",
+        "url": "https://www.producthunt.com/products/mito-health",
+        "desc": "Upload your last labs, get a cheaper retest plan",
         "published": "2026-12-17"
       },
       {
         "source": "producthunt",
-        "title": "AI Engineering from Scratch",
-        "url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
-        "desc": "From neural nets to production AI in 542 free lessons",
-        "published": "2026-12-18"
+        "title": "Wee Woo",
+        "url": "https://www.producthunt.com/products/wee-woo",
+        "desc": "A security guard for your MacBook",
+        "published": "2026-12-25"
       }
     ],
     "hn_show": [
       {
         "source": "hn_show",
-        "title": "Show HN: Outfit – Portable Ruby for Computers and Smartphones",
-        "url": "https://news.ycombinator.com/item?id=51055323",
-        "score": 40,
-        "comments": 6,
-        "published": "2026-12-25",
-        "by": "Kerrick",
+        "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+        "url": "https://news.ycombinator.com/item?id=51104266",
+        "score": 189,
+        "comments": 72,
+        "published": "2026-12-29",
+        "by": "saretup",
+        "desc": "Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words. We are excited to launch preview of two "
+      },
+      {
+        "source": "hn_show",
+        "title": "Show HN: Proofsheet – open-source agentic video editing",
+        "url": "https://news.ycombinator.com/item?id=51109091",
+        "score": 3,
+        "comments": 0,
+        "published": "2026-12-29",
+        "by": "qiqing",
         "desc": ""
       },
       {
         "source": "hn_show",
-        "title": "Show HN: Weight-space pruning - LLM agents prune models by editing weights",
-        "url": "https://news.ycombinator.com/item?id=51093726",
+        "title": "Show HN: Self-hosted archive for all your AI chats, instantly searchable",
+        "url": "https://news.ycombinator.com/item?id=51108949",
+        "score": 3,
+        "comments": 1,
+        "published": "2026-12-29",
+        "by": "ameesdotme",
+        "desc": "For sake of data portability across LLM-providers, and to prevent them lingering on to years of my conversations with them, I built a place to keep all my chats and make them easily searchable. It sup"
+      },
+      {
+        "source": "hn_show",
+        "title": "Show HN: Map of the Observable Math Universe",
+        "url": "https://news.ycombinator.com/item?id=51108687",
+        "score": 3,
+        "comments": 0,
+        "published": "2026-12-29",
+        "by": "gmays",
+        "desc": ""
+      },
+      {
+        "source": "hn_show",
+        "title": "Show HN: A free evolution game in the browser, the game I loved and I wanted",
+        "url": "https://news.ycombinator.com/item?id=51108537",
+        "score": 2,
+        "comments": 3,
+        "published": "2026-12-29",
+        "by": "Fanfulla",
+        "desc": ""
+      },
+      {
+        "source": "hn_show",
+        "title": "Show HN: Map for data center construction tracking in the US, world and space",
+        "url": "https://news.ycombinator.com/item?id=51108353",
         "score": 2,
         "comments": 0,
-        "published": "2026-12-28",
-        "by": "shreyasfadnavis",
+        "published": "2026-12-29",
+        "by": "lizhaoliu",
         "desc": ""
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: Subcode – an electronic music studio where code and grid are the same",
-        "url": "https://news.ycombinator.com/item?id=51093199",
-        "score": 4,
-        "comments": 1,
-        "published": "2026-12-28",
-        "by": "speedpower",
-        "desc": ""
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: Poldrix – Self-hosted open-source data platform (AGPL-3.0)",
-        "url": "https://news.ycombinator.com/item?id=51085264",
-        "score": 9,
-        "comments": 0,
-        "published": "2026-12-28",
-        "by": "poldrix-org",
-        "desc": ""
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: Dines - A formally verified recursive DNS resolver",
-        "url": "https://news.ycombinator.com/item?id=51088681",
-        "score": 4,
-        "comments": 0,
-        "published": "2026-12-28",
-        "by": "letmetweakit",
-        "desc": ""
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: Multiplayer ADE for Teams Alignment",
-        "url": "https://news.ycombinator.com/item?id=51081274",
-        "score": 16,
-        "comments": 4,
-        "published": "2026-12-28",
-        "by": "raghav0610",
-        "desc": "I recently built Chord [ https://chord.xerus.ai/ ], its a multiplayer ADE for teams to get first aligned before agent builds. I built this as a hobby project to help my team collaborate in agent sessi"
       }
     ],
     "seobox": {
