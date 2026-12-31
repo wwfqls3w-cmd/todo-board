@@ -1,120 +1,117 @@
 {
-  "date": "2026-12-30",
-  "fetched_at": "2026-12-30T04:46:11+08:00",
+  "date": "2027-01-01",
+  "fetched_at": "2027-01-01T04:46:31+08:00",
   "limit_per_site": 6,
   "sources": {
     "producthunt": [
       {
         "source": "producthunt",
-        "title": "NVIDIA Open Computer Agent (NOCA)",
-        "url": "https://www.producthunt.com/products/nvidia",
-        "desc": "Open-source AI agent for secure computer automation",
-        "published": "2026-12-28"
+        "title": "0security",
+        "url": "https://www.producthunt.com/products/0security",
+        "desc": "Open source AI agents that find and fix security holes",
+        "published": "2026-12-30"
       },
       {
         "source": "producthunt",
-        "title": "Nuko",
-        "url": "https://www.producthunt.com/products/nuko",
-        "desc": "AI-friendly browser-based motion design tool",
-        "published": "2026-12-28"
+        "title": "Stem Fission by Meta",
+        "url": "https://www.producthunt.com/products/meta",
+        "desc": "Split any song into vocals, drums, bass and the rest",
+        "published": "2026-12-30"
       },
       {
         "source": "producthunt",
-        "title": "Perplexity Guardian 1 Decider",
-        "url": "https://www.producthunt.com/products/perplexity-ai",
-        "desc": "A fast security model that scores threats in one pass",
-        "published": "2026-12-16"
+        "title": "Firecrawl People Search",
+        "url": "https://www.producthunt.com/products/extract-by-firecrawl",
+        "desc": "Search 250M+ people directly in ChatGPT and Claude",
+        "published": "2026-12-29"
       },
       {
         "source": "producthunt",
-        "title": "Step Code",
-        "url": "https://www.producthunt.com/products/step-3-5-flash",
-        "desc": "StepFun’s coding agent for long-running tasks",
-        "published": "2026-12-28"
+        "title": "Unsloth Creative Studio",
+        "url": "https://www.producthunt.com/products/unsloth",
+        "desc": "Create images, video and audio with local AI",
+        "published": "2026-12-30"
       },
       {
         "source": "producthunt",
-        "title": "Mito Upload Your Existing Labs",
-        "url": "https://www.producthunt.com/products/mito-health",
-        "desc": "Upload your last labs, get a cheaper retest plan",
-        "published": "2026-12-17"
+        "title": "ActionMeshV2 by Meta",
+        "url": "https://www.producthunt.com/products/meta",
+        "desc": "Turn a video into a moving 3D model",
+        "published": "2026-12-29"
       },
       {
         "source": "producthunt",
-        "title": "Wee Woo",
-        "url": "https://www.producthunt.com/products/wee-woo",
-        "desc": "A security guard for your MacBook",
-        "published": "2026-12-25"
+        "title": "Notion Custom Blocks",
+        "url": "https://www.producthunt.com/products/notion",
+        "desc": "Build your own tools inside Notion by describing them",
+        "published": "2026-12-26"
       }
     ],
     "hn_show": [
       {
         "source": "hn_show",
-        "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-        "url": "https://news.ycombinator.com/item?id=51104266",
-        "score": 189,
-        "comments": 72,
-        "published": "2026-12-29",
-        "by": "saretup",
-        "desc": "Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words. We are excited to launch preview of two "
+        "title": "Show HN: Raxis – I rebuilt PyTorch's core to understand how it works",
+        "url": "https://news.ycombinator.com/item?id=51119028",
+        "score": 36,
+        "comments": 0,
+        "published": "2026-12-30",
+        "by": "pgmesa",
+        "desc": "Hey there! For three and a half years I've wanted to know what really happens inside PyTorch when you add two tensors, and why it is so fast while supporting so much. After two projects of my own, I c"
       },
       {
         "source": "hn_show",
-        "title": "Show HN: Proofsheet – open-source agentic video editing",
-        "url": "https://news.ycombinator.com/item?id=51109091",
-        "score": 3,
-        "comments": 0,
-        "published": "2026-12-29",
-        "by": "qiqing",
+        "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+        "url": "https://news.ycombinator.com/item?id=51129845",
+        "score": 191,
+        "comments": 38,
+        "published": "2026-12-31",
+        "by": "sunmodza",
         "desc": ""
       },
       {
         "source": "hn_show",
-        "title": "Show HN: Self-hosted archive for all your AI chats, instantly searchable",
-        "url": "https://news.ycombinator.com/item?id=51108949",
+        "title": "Show HN: A word folding puzzle featuring a daily fox cartoon",
+        "url": "https://news.ycombinator.com/item?id=51103957",
+        "score": 37,
+        "comments": 16,
+        "published": "2026-12-29",
+        "by": "pell",
+        "desc": ""
+      },
+      {
+        "source": "hn_show",
+        "title": "Show HN: Flame Fusion, a Rust-to-Ruby Compiler",
+        "url": "https://news.ycombinator.com/item?id=51137807",
+        "score": 2,
+        "comments": 0,
+        "published": "2026-12-31",
+        "by": "LucasBrandt",
+        "desc": ""
+      },
+      {
+        "source": "hn_show",
+        "title": "Show HN: 10k Montecarlo Simulations of the Future",
+        "url": "https://news.ycombinator.com/item?id=51137172",
         "score": 3,
         "comments": 1,
-        "published": "2026-12-29",
-        "by": "ameesdotme",
-        "desc": "For sake of data portability across LLM-providers, and to prevent them lingering on to years of my conversations with them, I built a place to keep all my chats and make them easily searchable. It sup"
+        "published": "2026-12-31",
+        "by": "couAUIA",
+        "desc": "Hey everyone, this is a small side project of mine. It started by trying to centralise most statistics about the world and the economy (I am a big stats nerd, especially about trade between countries)"
       },
       {
         "source": "hn_show",
-        "title": "Show HN: Map of the Observable Math Universe",
-        "url": "https://news.ycombinator.com/item?id=51108687",
-        "score": 3,
-        "comments": 0,
+        "title": "Show HN: Night Photography Planner",
+        "url": "https://news.ycombinator.com/item?id=51102057",
+        "score": 44,
+        "comments": 10,
         "published": "2026-12-29",
-        "by": "gmays",
-        "desc": ""
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: A free evolution game in the browser, the game I loved and I wanted",
-        "url": "https://news.ycombinator.com/item?id=51108537",
-        "score": 2,
-        "comments": 3,
-        "published": "2026-12-29",
-        "by": "Fanfulla",
-        "desc": ""
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: Map for data center construction tracking in the US, world and space",
-        "url": "https://news.ycombinator.com/item?id=51108353",
-        "score": 2,
-        "comments": 0,
-        "published": "2026-12-29",
-        "by": "lizhaoliu",
+        "by": "brianhama",
         "desc": ""
       }
     ],
     "seobox": {
       "source": "seobox",
-      "title": "SEO.box : SEO Tools Box",
-      "url": "https://seo.box/",
-      "hash": "129dafee1538",
-      "desc": "静态 SEO 工具目录（非日更）：内容哈希变化即视为有更新"
+      "error": "<urlopen error timed out>"
     },
     "toolify": []
   }
