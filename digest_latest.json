@@ -1,111 +1,111 @@
 {
-  "date": "2027-01-01",
-  "fetched_at": "2027-01-01T04:46:31+08:00",
+  "date": "2027-01-02",
+  "fetched_at": "2027-01-02T04:49:17+08:00",
   "limit_per_site": 6,
   "sources": {
     "producthunt": [
       {
         "source": "producthunt",
-        "title": "0security",
-        "url": "https://www.producthunt.com/products/0security",
-        "desc": "Open source AI agents that find and fix security holes",
+        "title": "Omi TeamUp",
+        "url": "https://www.producthunt.com/products/omi-teamup",
+        "desc": "AI teammates with their own computer",
+        "published": "2026-12-31"
+      },
+      {
+        "source": "producthunt",
+        "title": "Kelvin",
+        "url": "https://www.producthunt.com/products/kelvin-2",
+        "desc": "Design circuit boards by hand or by prompt",
         "published": "2026-12-30"
       },
       {
         "source": "producthunt",
-        "title": "Stem Fission by Meta",
-        "url": "https://www.producthunt.com/products/meta",
-        "desc": "Split any song into vocals, drums, bass and the rest",
-        "published": "2026-12-30"
+        "title": "StarVessel",
+        "url": "https://www.producthunt.com/products/starvessel",
+        "desc": "A coding agent that shows what went into each model request",
+        "published": "2026-12-31"
       },
       {
         "source": "producthunt",
-        "title": "Firecrawl People Search",
-        "url": "https://www.producthunt.com/products/extract-by-firecrawl",
-        "desc": "Search 250M+ people directly in ChatGPT and Claude",
+        "title": "Convoza",
+        "url": "https://www.producthunt.com/products/convoza-2",
+        "desc": "Every chat app in one Mac window, and help with the reply",
         "published": "2026-12-29"
       },
       {
         "source": "producthunt",
-        "title": "Unsloth Creative Studio",
-        "url": "https://www.producthunt.com/products/unsloth",
-        "desc": "Create images, video and audio with local AI",
-        "published": "2026-12-30"
+        "title": "Autumn",
+        "url": "https://www.producthunt.com/products/autumn-5",
+        "desc": "Open-source Skydive alternative: control Windows by voice",
+        "published": "2026-12-31"
       },
       {
         "source": "producthunt",
-        "title": "ActionMeshV2 by Meta",
-        "url": "https://www.producthunt.com/products/meta",
-        "desc": "Turn a video into a moving 3D model",
-        "published": "2026-12-29"
-      },
-      {
-        "source": "producthunt",
-        "title": "Notion Custom Blocks",
-        "url": "https://www.producthunt.com/products/notion",
-        "desc": "Build your own tools inside Notion by describing them",
-        "published": "2026-12-26"
+        "title": "Skope",
+        "url": "https://www.producthunt.com/products/skope-4",
+        "desc": "Give your AI agent taste in design",
+        "published": "2026-12-31"
       }
     ],
     "hn_show": [
       {
         "source": "hn_show",
-        "title": "Show HN: Raxis – I rebuilt PyTorch's core to understand how it works",
-        "url": "https://news.ycombinator.com/item?id=51119028",
-        "score": 36,
-        "comments": 0,
-        "published": "2026-12-30",
-        "by": "pgmesa",
-        "desc": "Hey there! For three and a half years I've wanted to know what really happens inside PyTorch when you add two tensors, and why it is so fast while supporting so much. After two projects of my own, I c"
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
-        "url": "https://news.ycombinator.com/item?id=51129845",
-        "score": 191,
-        "comments": 38,
-        "published": "2026-12-31",
-        "by": "sunmodza",
-        "desc": ""
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: A word folding puzzle featuring a daily fox cartoon",
-        "url": "https://news.ycombinator.com/item?id=51103957",
-        "score": 37,
+        "title": "Show HN: Big Wide – A social network built on RSS",
+        "url": "https://news.ycombinator.com/item?id=51135410",
+        "score": 70,
         "comments": 16,
-        "published": "2026-12-29",
-        "by": "pell",
-        "desc": ""
-      },
-      {
-        "source": "hn_show",
-        "title": "Show HN: Flame Fusion, a Rust-to-Ruby Compiler",
-        "url": "https://news.ycombinator.com/item?id=51137807",
-        "score": 2,
-        "comments": 0,
         "published": "2026-12-31",
-        "by": "LucasBrandt",
-        "desc": ""
+        "by": "tjansen",
+        "desc": "I'm Tim, creator of the Big Wide network project (bigwide.net). This summer I came across rss.chat, a project by Dave Winer that showed how to make comments available via RSS. No RSS reader supported "
       },
       {
         "source": "hn_show",
-        "title": "Show HN: 10k Montecarlo Simulations of the Future",
-        "url": "https://news.ycombinator.com/item?id=51137172",
+        "title": "Show HN: Explore New York City in Lego",
+        "url": "https://news.ycombinator.com/item?id=51151198",
         "score": 3,
         "comments": 1,
-        "published": "2026-12-31",
-        "by": "couAUIA",
-        "desc": "Hey everyone, this is a small side project of mine. It started by trying to centralise most statistics about the world and the economy (I am a big stats nerd, especially about trade between countries)"
+        "published": "2027-01-01",
+        "by": "ProjectBarks",
+        "desc": ""
       },
       {
         "source": "hn_show",
-        "title": "Show HN: Night Photography Planner",
-        "url": "https://news.ycombinator.com/item?id=51102057",
-        "score": 44,
-        "comments": 10,
-        "published": "2026-12-29",
-        "by": "brianhama",
+        "title": "Show HN: mi1gba – run Monkey Island 1 on a gba",
+        "url": "https://news.ycombinator.com/item?id=51148773",
+        "score": 14,
+        "comments": 2,
+        "published": "2027-01-01",
+        "by": "iamjackg",
+        "desc": "As I wrote in the README, I want to be extremely upfront that this project was written entirely by Claude. With Anthropic's 2x token limits, I decided to have some fun and give in to full vibe coding."
+      },
+      {
+        "source": "hn_show",
+        "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+        "url": "https://news.ycombinator.com/item?id=51145206",
+        "score": 100,
+        "comments": 30,
+        "published": "2027-01-01",
+        "by": "anchit555",
+        "desc": ""
+      },
+      {
+        "source": "hn_show",
+        "title": "Show HN: Visualize how your vibe-coded app works",
+        "url": "https://news.ycombinator.com/item?id=51151528",
+        "score": 3,
+        "comments": 0,
+        "published": "2027-01-01",
+        "by": "krzysztofengpl",
+        "desc": ""
+      },
+      {
+        "source": "hn_show",
+        "title": "Show HN: SkillForum – A shared, self-hosted memory for AI agents",
+        "url": "https://news.ycombinator.com/item?id=51150679",
+        "score": 3,
+        "comments": 0,
+        "published": "2027-01-01",
+        "by": "molarmuaz",
         "desc": ""
       }
     ],
